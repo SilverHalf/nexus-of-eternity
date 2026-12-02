@@ -9,6 +9,9 @@ nav_order: 1
 
 This website contains a strategy guide and encounter information for the Nexus of Eternity Challenge Mode. Click on one of the links below to read the relevant sections.
 
+{: .warning}
+This guide is currently undergoing proofreading. Information may still be unreliable.
+
 <div class="row-container">
     <a href='./mechanics/index.html' class="index-button" style="background-image: url(./images/mechanics-logo.webp);">Mechanical Reference</a>
     <a href='./strategy/index.html' class="index-button" style="background-image: url(./images/strategy-logo.webp);">Strategy Guide</a>

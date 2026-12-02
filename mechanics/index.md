@@ -93,9 +93,7 @@ Vloxx is fully mobile and makes use of both skills and normal movement to reposi
 
 These are diametrically opposite effects that have a huge impact on the encounter.
 
-<img class='inline empowered'> [Empowered], similar to other bosses such as [Cerus](https://silverhalf.github.io/temple-of-febe/) and [Greer](https://silverhalf.github.io/mount-balrior/greer/overview.html), increases Vloxx's outgoing damage, and is gained whenever players fail mechanics. However, unlike these encounters, it also *reduces* incoming damage, making it vastly more dangerous. Furthermore, Vloxx will passively gain this effect from any living [Champion Weapons](#weapons), additionally gaining 10 <img class='inline empowered'> stacks whenever the boss transitions out of a split phase.
-
-When this mechanic is mismanaged, the group will start dealing increasingly less damage as the fight progresses, as mechanics in the later phases will become dangerously difficult to out-heal.
+<img class='inline empowered'> [Empowered], similar to other bosses such as [Cerus](https://silverhalf.github.io/temple-of-febe/) and [Greer](https://silverhalf.github.io/mount-balrior/greer/overview.html), increases Vloxx's outgoing damage, and is gained whenever players fail mechanics. However, unlike these encounters, it also *reduces* incoming damage, making it vastly more dangerous, and the boss will passively gain it from several sources, making it impossible to prevent him from acquiring a certain number of stacks.
 
 The only way to curb this effect is through its opposing mechanic, <img class='inline ascension'> [Ascension]. This is a buff applied to players, stacking up to 10. Losing any amount of <img class='inline ascension'> [Ascension] results in the boss gaining the same amount of <img class='inline empowered'> [Empowered], but the opposite is also true: gaining <img class='inline ascension'> [Ascension] is the only way of reducing <img class='inline empowered'> [Empowered].
 
@@ -130,7 +128,7 @@ flowchart TD
 ```
 {: .center}
 
-The only source of <img class='inline ascension'> [Ascension] is breaking the <img class='inline defiance'> [Defiance Bar] of any [Champion Weapons](#weapons) once they reach 25% of their maximum HP. Therefore, the encounter  mandates a large amount of cleave and careful positioning to both reduce the time that weapons spend alive and provide a steady source of <img class='inline ascension'> [Ascension] to offset the boss' passive <img class='inline empowered'> [Empowered] gains.
+The only source of <img class='inline ascension'> [Ascension] is [Champion Weapons](#weapons): a maximum of three stacks can be gained from each by breaking their <img class='inline defiance'> [Defiance Bar] once they reach 25% maximum HP. The encounter therefore mandates a large amount of cleave and careful positioning to both reduce the time that weapons spend alive and provide a steady source of <img class='inline ascension'> [Ascension] to offset the boss' passive <img class='inline empowered'> [Empowered] gains.
 
 ---
 
@@ -138,7 +136,7 @@ The only source of <img class='inline ascension'> [Ascension] is breaking the <i
 
 Much of Vloxx's skill targeting is based on the fixation mechanic. Vloxx will select a <img class='inline fixate-icon'> [Fixated] player at the beginning of the fight, who then becomes the focus of most of his mechanics. Vloxx will then periodically swap his target to another random player.
 
-The random nature of this mechanics means that players have to be ready to improvise and reposition rapidly in response to changes, especially when dealing with [Judgement of Eternity] and [Excision Extremis], which can both potentially end a run if mismanaged.
+The random nature of this selection means that players have to be ready to improvise and reposition rapidly in response to changes, especially when dealing with [Judgement of Eternity] and [Excision Extremis], which can both potentially end a run if mismanaged.
 
 ---
 
@@ -275,7 +273,7 @@ flowchart LR
     classDef default fill:#000000,stroke:#7fdefd,color:#7fdefd
 
     greens("`<img class='medium greens'> Greens`")
-    circle("`<img class='medium circle'> Echoing Blade`")
+    circle("`<img class='medium swords'> Echoing Blade`")
     port("`<img class='medium port'> Slice Through Reality`")
     geometry("`<img class='medium geometry'> Excision Extremis`")
     pools("`<img class='medium pools'> Pools`")
@@ -416,7 +414,7 @@ Players *lose* <img class='inline ascension'> stacks whenever they fail certain 
 
 Whenever a player loses <img class='inline ascension'> stacks, Vloxx will gain the same number of <img class='inline empowered'> [Empowered].
 
-Players will *gain* <img class='inline ascension'> stacks whenever they pick up *orbs*. Three of these drop from [Champion Weapons](#weapons) whenever their <img class='inline defiance'> [Defiance Bar] is broken.
+Players will *gain* <img class='inline ascension'> stacks whenever they pick up *orbs*. Three of these drop from [Champion Weapons](#weapons) when their <img class='inline defiance'> [Defiance Bar] is broken. Players cannot gain more than 10 stacks of <img class='inline ascension'> [Ascension], however players at the cap can still pick up orbs to reduce <img class='inline empowered'> [Empowered] on Vloxx.  
 
 ---
 
@@ -460,7 +458,7 @@ Greens have a maximum range of 3000 units. The number of greens in this mechanic
 #### Strategy (Anchors)
 {: .no_toc}
 
-The squad is divided into three groups of three people, usually called *left*, *mid* and *right*. Each group will have an *anchor*, representing the location where the group will stack inside a green. The *anchors* for the side groups act as *green baiters*, and attempt to stand  close to the boss to get targeted by a green. The tenth person is usually called the *joker* or the *float*. 
+The squad is divided into three groups of three people, usually called *left*, *mid* and *right*. Each group will have an *anchor*, a player that represents the location where the group will stack inside a green. The *anchors* for the side groups act as *green baiters*, and stand close to the boss to bait a green. The tenth person is usually called the *joker* or the *float*. 
 
 <img class='center' width='60%' src='./greens/green-strategy.webp'>
 
@@ -488,7 +486,7 @@ The squad is divided into a *melee* group and a *ranged* group. One player from 
 
 <img class='center' width='45%' src='./greens/green-strategy-subs.webp'>
 
-The mechanic is solved by having the <img class='inline fixate-icon'> [Fixate] stack with the healers, while all four player from the *melee* group try to bait a green. This should result in two of them getting targeted, one of which will then move over to the ranged group. This way, all three groups will have a green.
+The mechanic is solved by having the <img class='inline fixate-icon'> [Fixate] stack with the healers, while all four players from the *melee* group try to bait a green. This should result in two of them getting targeted, one of which will then move over to the ranged group. This way, all three groups will have a green.
 
 <img class='center' width='90%' src='./greens/green-strategy-subs-1.webp'>
 
@@ -560,7 +558,7 @@ These attacks can be used by Vloxx during the first phase or the final phase, or
 
 </div>
 
-Launches a massive orb towards the <img class='inline fixate-icon'> [Fixated] player, indicating the direction with a large arrow. The orb inflicts <img class='inline slow'> [Slow], <img class='inline burning'> [Burning] and <img class='inline knockback'> [Knockback] to players in its area. Once it reaches its maximum range of 1500 units, Vloxx teleports to it, unleashing a shockwave that deals damage and inflicts <img class='inline knockback'> [Knockback].
+Launches a massive orb towards the <img class='inline fixate-icon'> [Fixated] player, indicating the direction with a large arrow. The orb inflicts <img class='inline slow'> [Slow], <img class='inline burning'> [Burning] and <img class='inline knockback'> [Knockback] and strips boons from players in its area, represented by a red aura. Once it reaches its maximum range of 1500 units, Vloxx teleports to it, unleashing a shockwave that deals damage and inflicts <img class='inline knockback'> [Knockback].
 
 After teleporting, Vloxx will maintain an aura for a few seconds that continues to <img class='inline knockback'> [Knockback] and <img class='inline slow'> [Slow] players.
 
@@ -1063,7 +1061,7 @@ Spawns at the beginning of the second split phase (40%). Can use the skills: [Di
 | **Armor** | 2597 (standard) |
 | **Hitbox** | 100 (small) |
 
-Champion weapons spawn in before the main phase associated with their form. When killed, they will respawn 40 seconds later. They will always spawn and respawn at the same locations in the arena.
+Champion weapons spawn in before the main phase associated with their form. When killed, they will respawn 40 seconds later as long as there is at least one stack of <img class='inline empowered'> [Empowered] on the boss. They will always spawn and respawn at the same locations in the arena.
 
 <img class=center width="60%" src='./weapon-spawns.webp'>
 
@@ -1074,7 +1072,10 @@ Weapons will grant Vloxx a stack of <img class='inline empowered'> [Empowered] 2
 {: .note}
 This means that weapons should be killed at most 84 seconds after spawning to remain neutral on <img class='inline empowered'> [Empowered]. The <img class='inline achievement'> [True Visionary](https://wiki.guildwars2.com/wiki/The_Nexus_of_Eternity) achievement, which involves ending on less than 10 stacks, requires killing seven champions in less than 24 seconds, or 11 champions in less than 44 seconds, or 21 champions in less than 64 seconds.
 
-Weapons gain a CC bar at 25% HP. When this bar is broken, they will spawn in three orbs that grant a stack of <img class='inline ascension'> [Ascension] when picked up by a player, removing a stack of <img class='inline empowered'> [Empowered] from Vloxx. These orbs can only be spawned once per add, and persist for 2 minutes before de-spawning.
+Weapons gain a CC bar at 25% HP. When this bar is broken they will spawn in three orbs that grant a stack of <img class='inline ascension'> [Ascension] when picked up by a player, removing a stack of <img class='inline empowered'> [Empowered] from Vloxx. These orbs can only be spawned once per add, and persist for 2 minutes before de-spawning.
+
+{. warning}
+Weapons will only spawn orbs if Vloxx has at least one stack of <img class='inline empowered'> [Empowered].
 
 ---
 
