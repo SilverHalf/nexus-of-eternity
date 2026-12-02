@@ -17,7 +17,7 @@ nav_order: 3
 </div>
 </details>
 
-The standard strategy for the Nexus of Eternity focuses on precise positioning and well-timed defensive utility. This guide is a written version of this <img class='inline youtube'> [video guide](https://www.youtube.com/watch?v=NNYx8mR8HwI) by *Wolf*.
+The standard strategy for the Nexus of Eternity focuses on precise positioning and well-timed defensive utility. This guide is a written version of this <img class='inline youtube'> [video guide](https://www.youtube.com/watch?v=NNYx8mR8HwI) by *Wolf*, and contains both general considerations and a play-by-play walkthrough of the entire encounter.
 
 ---
 
@@ -125,7 +125,7 @@ Vloxx has a love-hate relationship with projectile management.
 
 In the first phase, reflection or nullification skills can be extremely dangerous due to [Eternal Reflection]. This skill will generate large amounts of AoE damage when hitting these effects, easily leading to <img class='inline invuln'> [Downstates]. Groups will generally avoid using any projectile nullification except when they are absolutely certain that it will not overlap with this mechanic.
 
-In phase 2, [Raging Storm] requires at least 20 seconds of continuous coverage to prevent both the <img class='inline knockback'> [Knockback] and the formation of dangerous pools under the group. This is usually done either by running a *solo bubble*, such as a heal <img class='inline vindicator'> [Vindicator], or by setting up a *rotation* with at least four sources of projectile negation, usually either <img class='inline feedback'> [Feedback] or <img class='inline cpc'> [Corrosive Poison Cloud].
+In phase 2, [Raging Storm] requires at least 20 seconds of continuous coverage to prevent both the <img class='inline knockback'> [Knockback] and the formation of dangerous pools under the group. This is usually done either by running a *solo bubble*, such as a heal <img class='inline vindicator'> [Vindicator], or by setting up a *rotation* with at least three sources of projectile negation. This is usually done with <img class='inline scourge'> [Scourges] running <img class='inline cpc'> [Corrosive Poison Cloud], with <img class='inline feedback'> [Feedback] from the healers as a backup.
 
 In the final phase, [Raging Storm] lasts for the entire phase. This requires permanent projectile reflection (outside of legendary mode), which can again be done with a solo bubble. Alternatively, have three <img class='inline necromancer'> [Necromancers] rotate casts of <img class='inline cpc'> [Corrosive Poison Cloud]. With the proper timing, this skill can be re-cast off cooldown to provide permanent coverage for the main stack, freeing up <img class='inline feedback'> [Feedback] for the side groups during greens.
 
@@ -308,17 +308,149 @@ If you get an additional dash, try to bait it again towards <img class='inline a
 
 <img class=divider>
 
+## First Split Phase
+
+After phasing the boss to 70%, where you go depends on the state of the [Champion Staff].
+- If the [Champion Staff] is low, the healers should CC it while the group runs over to the [Champion Cosmic Piercer].
+- If the [Champion Staff] is healthy, the group should stack on it and DPS it down, waiting for the elementals to teleport to them.
+
+{: .note}
+Players running <img class='inline epidemic'> [Epidemic] can use it on Vloxx once he becomes targetable. This will usually spread his conditions (which should persist from the previous phase) to all the adds in the arena.
+
+{: .warning}
+When the staff is low, move away from it so that you do not collect any <img class='inline ascension'> [Ascension] prematurely. Only collect it after the CC, when Vloxx gains 10 <img class='inline empowered'> stacks.
+
+CC the [Champion Cosmic Piercer] once you are DPSing it to prevent it from teleporting away. Provide <img class='inline stability'> [Stability] or <img class='inline aegis'> [Aegis] for the large AoE <img class='inline float'> [Floats] that Vloxx casts on the group during this phase.
+
+Once all elementals are dead, move to Vloxx and stack on <img class='inline circle'> while CCing his <img class='inline defiance'> [Defiance Bar].
+
+<img class=divider>
+
 ## Second Phase
 
 In very high DPS groups that rapidly complete the split phase, [Judgement of Eternity] will not have come off cooldown before the beginning of the second phase. This will mix up the precise order of mechanics, resulting in the boss dashing first before casting [Judgement of Eternity]. Most considerations in this section remain valid, but players will have to adapt to the new order.
 
-#### First Split Phase
+---
 
-After phasing the boss to 70%
+#### Opening Sequence
+
+```mermaid
+flowchart LR
+    %%{init: {'themeVariables': { 'edgeLabelBackground': 'transparent'}}}%%
+    linkStyle default stroke:#7fdefd,stroke-width:3px,color:#7fdefd,font-size:13px,background-color:#000000
+    classDef default fill:#000000,stroke:#7fdefd,color:#7fdefd
+
+    greens("`<img class='medium greens'> Greens`")
+    charge("`<img class='medium charge'> Charge`")
+    pizza("`<img class='medium pizza'> Worldpiercer`")
+    spears("`<img class='medium spears'> Raging Storm`")
+
+    greens --> charge
+    charge --> pizza
+    pizza --> spears
+```
+
+Start the phase by baiting [Greens]. The <img class='inline fixate-icon'> [Fixate] should stack on <img class='inline circle'> to bait [Cosmic Charge] towards the staff spawn point on <img class='inline arrow'>. Once the indicator for the mechanic appears, move out of it while solving greens. Healers should provide:
+- <img class='inline stability'> [Stability] with <img class='inline marshal'> [Tale of the Valiant Marshal] to prevent <img class='inline knockback'> [Knockback].
+- <img class='inline aegis'> [Aegis] with <img class='inline rogue'> [Tale of the Honorable Rogue] to prevent the charge's boonstrip component from removing the <img class='inline stability'> [Stability].
+
+Follow the charge with the greens, stacking on top of the trail once they pop. Out-heal the damage from the trail, and have the <img class='inline fixate-icon'> [Fixate] position slightly to the side of the main stack, so that [Worldpiercer] spawns offset from the main group, reducing the amount of movement necessary.
+
+<img class=center width='70%' src='./p2-opener.webp'>
+
+{: .note}
+This opener has the advantage of bringing the group towards the [Champion Staff] spawn (potentially collecting any <img class='inline ascension'> [Ascension] left over if the staff was killed in the split phase) and freeing up the way towards the center of the arena, which makes it much easier to gather any drops from the [Champion Spear].
+
+Immediately after the charge, the group will have to deal with [Raging Storm]. This involves the use of a solo bubble, or several projectile negation skills in series following a [rotation](#projectile-management). This is  usually three casts of <img class='inline cpc'> [Corrosive Poison Cloud] (due to its longer duration) used at specific instants:
+1. The <img class='inline cpc'> first when the initial spear is about to land.
+2. The <img class='inline cpc'> second when the boss uses [Thousand Strikes].
+3. The <img class='inline cpc'> last when the indicators for [Probability Distribution] appear.
+
+---
+
+#### Second Sequence
+
+```mermaid
+flowchart LR
+    %%{init: {'themeVariables': { 'edgeLabelBackground': 'transparent'}}}%%
+    linkStyle default stroke:#7fdefd,stroke-width:3px,color:#7fdefd,font-size:13px,background-color:#000000
+    classDef default fill:#000000,stroke:#7fdefd,color:#7fdefd
+
+    greens("`<img class='medium greens'> Greens`")
+    charge("`<img class='medium charge'> Charge`")
+    pizza("`<img class='medium pizza'> Worldpiercer`")
+    pools("`<img class='medium pools'> Pools`")
+
+    pools --> pizza
+    pizza --> greens
+    greens --> charge
+```
+
+Play [Probability Distribution] by having the three targeted players run out behind the group and place the pools slightly to the side. This ensures that the group does not have to move from its current position.
+
+<img class=center width='70%' src='./p2-pools-baiting.webp'>
+
+Immediately after placing the pools, the <img class='inline fixate-icon'> [Fixate] should position to the side in order to bait [Worldpiercer] off the main group.
+
+Bait greens immediately after [Worldpiercer]. The way greens position once assign depends on the strategy, but is similar for both *anchor* and *subgroup* baiting. The <img class='inline fixate-icon'> [Fixate] will move behind the pools, leaving as much space as possible for the other greens to maneuver.
+
+<img class=center width='70%' src='./p2-green-charge.webp'>
+
+[Cosmic Charge] here lines up almost perfectly with [Greens], and mobility is reduced due to [Worldpiercer] and the leftover pools from [Probability Distribution]. Healers should be prepared to provide <img class='inline stability'> [Stability] with <img class='inline marshal'> [Tale of the Valiant Marshal]. <img class='inline august-queen'> [Tale of the August Queen] can also be used here to provide additional safety and protection from <img class='inline knockback'> [Knockbacks] and boonstrip.
+
+{: .warning}
+A new <img class='inline fixate-icon'> [Fixate] is often selected at this point: be ready for the charge to go in an unexpected direction.
+
+Healers should then provide <img class='inline superspeed'> [Superspeed] with <img class='inline rogue'> [Tale of the Honorable Rogue] for moving to Vloxx's new location.
+
+Not highlighted in this guide are several casts of [Thousand Strikes] that occur during this and following sequences. These can be dangerous, especially if they overlap with the same skill cast from the [Champion Spear], as they deal significant damage and apply multiple stacks of <img class='inline vulnerability'> [Vulnerability]. Healers should save their burst heals and time them with these attacks, then cleanse afterwards.
+
+---
+
+#### Third Sequence
+
+```mermaid
+flowchart LR
+    %%{init: {'themeVariables': { 'edgeLabelBackground': 'transparent'}}}%%
+    linkStyle default stroke:#7fdefd,stroke-width:3px,color:#7fdefd,font-size:13px,background-color:#000000
+    classDef default fill:#000000,stroke:#7fdefd,color:#7fdefd
+
+    greens("`<img class='medium greens'> Greens`")
+    pizza("`<img class='medium pizza'> Worldpiercer`")
+    spears("`<img class='medium spears'> Raging Storm`")
+    pools("`<img class='medium pools'> Pools`")
+    charge("`<img class='medium charge'> Charge`")
+
+    spears --> pools
+    pools --> pizza
+    pizza --> greens
+    greens --> charge
+```
+
+Run after the boss and move out of the trail. [Raging Storm] begins almost immediately: solve it the same as with the previous cast, by either setting up a solo bubble or cycling through the projectile negation rotation.
+
+[Probability Distribution] and [Worldpiercer] heavily overlap during this sequence. Solve these two mechanics by:
+1. Calling out a side to move to once [Worldpiercer] spawns on the group.
+2. Stack [Probability Distribution] on the group, call out a side to dodge to and wait for it to drop.
+3. Once the pools have dropped and the walls have spawned, all the group should dodge out of the AoEs and through the wall, ending up in a clear "slice".
+
+<img class=center width='100%' src='./p2-pool-dodging.webp'>
+
+Make sure to cleanse after dodging through the wall, as it will apply a dangerous amount of <img class='inline burning'> [Burning]. Shortly after, you will have to solve [Greens] followed by [Cosmic Charge]. Compared to earlier, there is almost no overlap between these two mechanics, making them much easier to solve.
+
+If the phase continues further, the group will have to deal with an additional cast of [Raging Storm] followed by [Worldpiercer] and [Probability Distribution]. Solve these mechanics the same as with previous occurrences. You should be phasing amply before the next [Greens].
+
+<img class=divider>
+
+## Second Split Phase
 
 <img class=divider>
 
 ## Third Phase
+
+<img class=divider>
+
+## Third Split Phase
 
 <img class=divider>
 
@@ -402,6 +534,7 @@ After phasing the boss to 70%
 [Downstate]: https://wiki.guildwars2.com/wiki/Downstate
 [Crippled]: https://wiki.guildwars2.com/wiki/Cripple
 [Knockback]: https://wiki.guildwars2.com/wiki/Knockback
+[Knockbacks]: https://wiki.guildwars2.com/wiki/Knockback
 [Knockdown]: https://wiki.guildwars2.com/wiki/Knockdown
 [Slow]: https://wiki.guildwars2.com/wiki/Slow
 [Burning]: https://wiki.guildwars2.com/wiki/Burning
@@ -424,6 +557,7 @@ After phasing the boss to 70%
 [Champion Weapons]: ../mechanics/index.html#weapons
 [Champion Elemental]: ../mechanics/index.html#elementals
 [Champion Elementals]: ../mechanics/index.html#elementals
+[Champion Cosmic Piercer]: ../mechanics/index.html#elementals
 [Elite Elementals]: ../mechanics/index.html#elementals
 
 <!-- Other -->
