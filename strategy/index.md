@@ -5,6 +5,7 @@ nav_order: 3
 ---
 
 [Return to Home](../index.html){: .btn} [Mechanical Reference](../mechanics/index.html){: .btn}
+{: .center}
 
 # Strategy Guide
 {: .no_toc}
@@ -19,14 +20,13 @@ nav_order: 3
 
 The standard strategy for the Nexus of Eternity focuses on precise positioning and well-timed defensive utility. This guide is a written version of this <img class='inline youtube'> [video guide](https://www.youtube.com/watch?v=NNYx8mR8HwI) by *Wolf*, and contains both general considerations and a play-by-play walkthrough of the entire encounter.
 
----
 
 #### Main Points
 {: .no_toc}
 - A large amount of defensive utility is required to manage Vloxx's attack variety. Projectile management and <img class='inline stability'> [Stability] are common failure points.
 - Vloxx deals a great amount of damage, which increases as the fight goes on. Proper healing and defensive capabilities are essential.
 - Groups must constantly cleave [Champion Weapons] to counteract Vloxx's passive <img class='inline empowered'> [Empowered] gain.
-- Vloxx randomly selects a <img class='inline fixate-icon'> [Fixate] to focus with mechanics. This forces groups to adapt based on the target, especially for [solving greens](#solving-greens) and [opposition tanking]().
+- Vloxx randomly selects a <img class='inline fixate-icon'> [Fixate] to focus with mechanics. This forces groups to adapt based on the target, especially for [solving greens](#solving-greens) and [opposition tanking](#opposition-tanking).
 
 <img class=divider>
 
@@ -231,7 +231,7 @@ The [Champion Staff] is affected by movement-impairing conditions such as <img c
 Healers can immediately target the staff once it's close, so they are ready to CC it when it reaches 25% HP. Have players walk away from it beforehand so that they do not prematurely pick up any <img class='inline ascension'> [Ascension].
 
 {: .warning}
-Only collect orbs if there are more than one stack of <img class='inline empowered'> [Empowered] on the boss. This is because orbs will only be generated when CCing a weapon if Vloxx has at least one <img class='inline empowered'> stack.
+Only collect orbs if there is more than one stack of <img class='inline empowered'> [Empowered] on the boss. This is because orbs will only be generated when CCing a weapon if Vloxx has at least one <img class='inline empowered'> stack.
 
 Players targeted by [Probability Distribution] (including the <img class='inline fixate-icon'> [Fixate]) can place it down between the boss and the arena, leaving some free space closer to the boss if possible. The <img class='inline fixate-icon'> [Fixate] should then stand opposite from the rest of the group, baiting [Eternal Reflection] away from them.
 
@@ -255,7 +255,7 @@ flowchart LR
     greens --> curse
 ```
 
-The <img class='inline fixate-icon'> [Fixate] should move on group before [chains] start spawning. As soon as the third green appears, the healers will <img class='inline stunbreak'> [Stunbreak] using <img class='inline marshal'> [Tale of the Valiant Marshal]. Players should pay attention so that greens do not overlap and at least two people are present in each green.
+The <img class='inline fixate-icon'> [Fixate] should move on group before [chains] start spawning. As soon as the third green appears, healers should <img class='inline stunbreak'> [Stunbreak] using <img class='inline marshal'> [Tale of the Valiant Marshal]. Players should pay attention so that greens do not overlap and at least two people are present in each green.
 
 Immediately after the <img class='inline stunbreak'> [Stunbreak], the <img class='inline fixate-icon'> [Fixate] should position between Vloxx and the arena wall to bait [Annihilating Orb]. When done correctly, this ensures that the ensuing dash is interrupted by the arena wall, resulting in minimal movement by the boss and increased damage uptime. Healers should provide <img class='inline stability'> [Stability] for the dash and shockwave using <img class='inline crescendo'> [Crescendo].
 
@@ -309,7 +309,7 @@ Once all elementals are dead, move to Vloxx and stack on <img class='inline circ
 
 ## Second Phase
 
-In very high DPS groups that rapidly complete the split phase, [Judgement of Eternity] will not have come off cooldown before the beginning of the second phase. This will mix up the precise order of mechanics, resulting in the boss dashing first before casting [Judgement of Eternity]. Most considerations in this section remain valid, but players will have to adapt to the new order.
+In very high DPS groups that rapidly complete the split phase, [Judgement of Eternity] will not have come off cooldown before the beginning of the second phase. This will mix up the precise order of mechanics, resulting in the boss dashing first before casting [Judgement of Eternity]. Most considerations in this section remain valid, but players will have to adapt to the new skill order.
 
 ---
 
@@ -333,7 +333,7 @@ flowchart LR
 
 Start the phase by baiting [Greens]. The <img class='inline fixate-icon'> [Fixate] should stack on <img class='inline circle'> to bait [Cosmic Charge] towards the staff spawn point on <img class='inline arrow'>. Once the indicator for the mechanic appears, move out of it while solving greens. Healers should provide:
 - <img class='inline stability'> [Stability] with <img class='inline marshal'> [Tale of the Valiant Marshal] to prevent <img class='inline knockback'> [Knockback].
-- <img class='inline aegis'> [Aegis] with <img class='inline rogue'> [Tale of the Honorable Rogue] to prevent the charge's boonstrip component from removing the <img class='inline stability'> [Stability].
+- <img class='inline aegis'> [Aegis] with <img class='inline rogue'> [Tale of the Honorable Rogue] to prevent the charge's boonstrip component from removing <img class='inline stability'> [Stability].
 
 Follow the charge with the greens, stacking on top of the trail once they pop. Out-heal the damage from the trail, and have the <img class='inline fixate-icon'> [Fixate] position slightly to the side of the main stack, so that [Worldpiercer] spawns offset from the main group, reducing the amount of movement necessary.
 
@@ -373,18 +373,18 @@ Play [Probability Distribution] by having the three targeted players run out beh
 
 Immediately after placing the pools, the <img class='inline fixate-icon'> [Fixate] should position to the side in order to bait [Worldpiercer] off the main group.
 
-Bait greens immediately after [Worldpiercer]. The way greens position once assign depends on the strategy, but is similar for both *anchor* and *subgroup* baiting. The <img class='inline fixate-icon'> [Fixate] will move behind the pools, leaving as much space as possible for the other greens to maneuver.
+Bait greens immediately after [Worldpiercer]. The green positioning once targets are selected is similar for both *anchor* and *subgroup* baiting. In both cases, the <img class='inline fixate-icon'> [Fixate] will move behind the pools, leaving as much space as possible for the other greens to maneuver, while one green stays melee and the other goes ranged.
 
 <img class=center width='70%' src='./p2-green-charge.webp'>
 
-[Cosmic Charge] here lines up almost perfectly with [Greens], and mobility is reduced due to [Worldpiercer] and the leftover pools from [Probability Distribution]. Healers should be prepared to provide <img class='inline stability'> [Stability] with <img class='inline marshal'> [Tale of the Valiant Marshal]. <img class='inline august-queen'> [Tale of the August Queen] can also be used here to provide additional safety and protection from <img class='inline knockback'> [Knockbacks] and boonstrip.
+[Cosmic Charge] lines up almost perfectly with [Greens], and space is reduced due to [Worldpiercer] and the leftover pools from [Probability Distribution]. Healers should be prepared to provide <img class='inline stability'> [Stability] with <img class='inline marshal'> [Tale of the Valiant Marshal]. <img class='inline august-queen'> [Tale of the August Queen] can also be used to provide additional safety and protection from <img class='inline knockback'> [Knockbacks] and boonstrip.
 
 {: .warning}
 A new <img class='inline fixate-icon'> [Fixate] is often selected at this point: be ready for the charge to go in an unexpected direction.
 
 Healers should then provide <img class='inline superspeed'> [Superspeed] with <img class='inline rogue'> [Tale of the Honorable Rogue] for moving to Vloxx's new location.
 
-Not highlighted in this guide are several casts of [Thousand Strikes] that occur during this and following sequences. These can be dangerous, especially if they overlap with the same skill cast from the [Champion Spear], as they deal significant damage and apply multiple stacks of <img class='inline vulnerability'> [Vulnerability]. Healers should save their burst heals and time them with these attacks, then cleanse afterwards.
+Not highlighted in this guide are several casts of [Thousand Strikes] that occur during this and following sequences. These can be dangerous, especially if they overlap with the same skill cast from the [Champion Spear], as they deal significant damage and apply multiple stacks of <img class='inline vuln'> [Vulnerability]. Healers should save their burst heals and time them with these attacks, then cleanse afterwards.
 
 ---
 
@@ -504,13 +504,60 @@ Play the rest of the phase following these concepts until you enter the final sp
 
 ## Third Split Phase
 
+Again in this phase you have the choice of whether to go after the [Champion Weapons] or [Champion Elementals]. Groups going for the achievement or with a lot of extra time should focus on the weapons, as it is beneficial to have them out of the way for the next phase (especially the [Champion Staff]!). Groups with little time left can instead focus the elementals for a faster overall split phase.
+
+The elite [Bulwark] will once more use charges and projectiles throughout the split phase: deal with them the same as previously. Use <img class='inline epidemic'> [Epidemic] on the boss to kill the elites, and stack on <img class='inline triangle'> to CC.
+
 <img class=divider>
 
 ## Final Phase
 
+This phase can be played in two ways:
+- *Melee* strategies are viable in CM only, and keep the squad in a static melee position while rotating projectile reflection.
+- *Ranged* strategies are viable for both CM and LCM, and have the group rotate constantly around the boss to avoid mechanics.
+
+---
+
+#### Melee Strategy
+
+This strategy takes advantage of the fact that Vloxx is facing *east* for the entirety of the phase. This means that players can stack due west (on the <img class='inline triangle'> marker) to avoid all casts of [Excision Extremis]. This requires permanent projectile reflection to manage [Raging Storm], but is otherwise very easy and grants overall higher DPS than the ranged strategy.
+
+Begin the phase by solving [Greens] close to the boss. The boss is <img class='inline invuln'> [Invulnerable] at this point, so use the time to pre-stack conditions and damage any [Champion Weapons] that are still alive. Once the greens pop, everyone will stack on <img class='inline triangle'> and get ready for the projectile rotation.
+1. The first <img class='inline cpc'> [Corrosive Poison Cloud] should be used when the orbs from [Surrounding Curse] are raining down.
+2. The second should be placed during [Excision Extremis], or six seconds after the first.
+3. The third should be placed when the circles from [Probability Distribution] are halfway full.
+
+All <img class='inline cpc'> [Corrosive Poison Cloud] casts should be on <img class='inline triangle'>. Players should recast the skill as soon as it comes off cooldown, prioritizing it over anything else.
+
+[Probability Distribution] should be placed behind the group. Players should wiggle to see if they are targeted by the mechanic: many failures at this point occur due to players not realizing they are targeted.
+
+Immediately after [Probability Distribution], players should bait greens. There are two ways to play the greens once they are baited.
+- *Bunker* greens are played by having all three greens overlap inside the area of a single <img class='inline cpc'> [Corrosive Poison Cloud]. This ensures that players are covered 100% of the time, but requires very precise positioning.
+
+<img class=center width='60%' src='./p4-bunker-greens.webp'>
+
+- *Feedback* greens are played by having players position in the normal manner, and covering the side greens with <img class='inline feedback'> [Feedback]. <img class='inline august-queen'> [Tale of the August Queen] can also be used when the greens are three quarters of the way filled, since <img class='inline feedback'> [Feedback] only lasts 6 seconds.
+
+<img class=center width='55%' src='./p4-standard-greens.webp'>
+
+Once greens are solved, players can go back to stacking normally. The phase should end before the third greens occur, as they have a nasty overlap with every other mechanic present in the phase.
+
+---
+
+#### Ranged Strategy
+
+This strategy is most useful for *Legendary Mode*, as it does not require any projectile reflection. It involves rotating around the boss, [Boneskinner](https://wiki.guildwars2.com/wiki/Boneskinner) style, avoiding mechanics by moving out of them.
+
+Begin the phase by solving [Greens] close to the boss. The boss is <img class='inline invuln'> [Invulnerable] at this point, so use the time to pre-stack conditions and damage any [Champion Weapons] that are still alive. Once the greens pop, move out, stay ranged and start rotating, remaining stacked as much as possible. Only move once you see mechanics on you: if you move too much you run the risk of going "all the way around" and cutting off your own path.
+
+You can solve [Probability Distribution] by letting the targeted players stay on stack and have everyone dodge to the side once the pools drop. Immediately after this mechanic you will have to bait [Greens]. These are usually solved by having one group stay melee, with the other greens lined up behind them.
+
+Stack up after the greens and continue rotating. The phase should end before the third greens occur, as they have a nasty overlap with every other mechanic present in the phase.
+
 <img class=divider>
 
 [Return to Home](../index.html){: .btn} [Mechanical Reference](../mechanics/index.html){: .btn} [Return to Top](#strategy-guide){: .btn .fixed}
+{: .center}
 
 <!-- Links to other pages in the guide -->
 [Judgement of Eternity]: ../mechanics/index.html#judgement-of-eternity
@@ -613,6 +660,7 @@ Play the rest of the phase following these concepts until you enter the final sp
 [Champion Cosmic Piercer]: ../mechanics/index.html#elementals
 [Champion Bulwark]: ../mechanics/index.html#elementals
 [Elite Elementals]: ../mechanics/index.html#elementals
+[Bulwark]: ../mechanics/index.html#elementals
 
 <!-- Other -->
 [Defiance Bar]: https://wiki.guildwars2.com/wiki/Defiance_bar
