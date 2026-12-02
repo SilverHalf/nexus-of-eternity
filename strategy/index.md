@@ -121,13 +121,13 @@ Groups should decide on the strategy beforehand, and assign players to their spe
 
 ### Projectile Management
 
-Vloxx has a love-hate relationship with projectile management.
+Projectile management is extremely useful on Vloxx, with one important caveat.
 
-In the first phase, reflection or nullification skills can be extremely dangerous due to [Eternal Reflection]. This skill will generate large amounts of AoE damage when hitting these effects, easily leading to <img class='inline invuln'> [Downstates]. Groups will generally avoid using any projectile nullification except when they are absolutely certain that it will not overlap with this mechanic.
+In the first phase, any reflection or nullification becomes extremely dangerous due to [Eternal Reflection]. This skill will generate extreme AoE damage when hitting these effects, easily leading to <img class='inline invuln'> [Downstates]. Groups will generally avoid using any projectile nullification in this phase except when they are absolutely certain that it will not overlap with this mechanic.
 
-In phase 2, [Raging Storm] requires at least 20 seconds of continuous coverage to prevent both the <img class='inline knockback'> [Knockback] and the formation of dangerous pools under the group. This is usually done either by running a *solo bubble*, such as a heal <img class='inline vindicator'> [Vindicator], or by setting up a *rotation* with at least three sources of projectile negation. This is usually done with <img class='inline scourge'> [Scourges] running <img class='inline cpc'> [Corrosive Poison Cloud], with <img class='inline feedback'> [Feedback] from the healers as a backup.
+In phase 2, [Raging Storm] requires at least 20 seconds of continuous coverage to prevent both the <img class='inline knockback'> [Knockback] and the formation of dangerous pools under the group. This is usually done either by running a *solo bubble*, such as a heal <img class='inline vindicator'> [Vindicator], or by setting up a *rotation* with at least three sources of projectile negation. This is usually done using <img class='inline scourge'> [Scourges] running <img class='inline cpc'> [Corrosive Poison Cloud], with <img class='inline feedback'> [Feedback] from the healers as a backup.
 
-In the final phase, [Raging Storm] lasts for the entire phase. This requires permanent projectile reflection (outside of legendary mode), which can again be done with a solo bubble. Alternatively, have three <img class='inline necromancer'> [Necromancers] rotate casts of <img class='inline cpc'> [Corrosive Poison Cloud]. With the proper timing, this skill can be re-cast off cooldown to provide permanent coverage for the main stack, freeing up <img class='inline feedback'> [Feedback] for the side groups during greens.
+In the final phase, [Raging Storm] results in continuous casts, without any interruptions. This requires permanent projectile reflection (outside of legendary mode), which can again be done with a solo bubble or with three rotating casts of <img class='inline cpc'> [Corrosive Poison Cloud]. This frees up <img class='inline feedback'> [Feedback] for the side groups during [Greens].
 
 ---
 
@@ -176,7 +176,7 @@ As a result of <img class='inline troubadour'> [Troubadour]'s dominance, boon su
 
 Common strategies cover projectile negation by running at least three <img class='inline scourge'> [Scourges] with <img class='inline cpc'> [Corrosive Poison Cloud] (two in Legendary Mode). These also bring additional utility for the encounter, such as <img class='inline epidemic'> [Epidemic] and large amounts of condition cleanse. Alternatively, some groups will run a heal <img class='inline vindicator'> [Vindicator] to cover projectile negation on its own, pairing it with a [Celestial] <img class='inline troubadour'> [Troubadour].
 
-The encounter generally favours *condition damage*, since phases are long and conditions will keep ticking on the boss for some time after the beginning of each split phase. Condition builds also have the advantage of [Trailblazer] prefix gear, granting them massively improved survivability for a moderate DPS loss.
+The encounter generally favours *condition damage*, since phases are long and conditions will keep ticking on the boss for some time after the beginning of each split phase. Condition builds also have the advantage of [Trailblazer] gear, granting them massively improved survivability in exchange for a moderate DPS loss.
 
 <img class=divider>
 
@@ -188,10 +188,11 @@ In this phase, Vloxx will wield his staff and have access to [staff skills](../m
 The mechanic order described in this phase is the standard that most players will see in most pulls. However, Vloxx can self-interrupt if he's forced to move, resulting in a new order. This can be avoided by maintaining constant <img class='inline immobile'> [Immobile] uptime.
 
 #### Before the Fight
-
+{: .no_toc}
 - Place down [markers].
 - Decide on a [green strategy](#solving-greens). Divide the squad into groups based on the strategy.
 - Set up a [rotation](#projectile-management) for projectile management in phase 2 and phase 4.
+- Assign one <img class='inline feedback'> [Feedback] or <img class='inline cpc'> [Corrosive Poison Cloud] to each green for phase 3.
 
 ---
 
@@ -284,27 +285,7 @@ Place the [pools] from [Probability Distribution] away from the group, towards t
 
 [Chains] and [Greens] are then solved the same as previously. Groups with high DPS should be phasing during this sequence.
 
----
-
-#### Final Sequence
-
-```mermaid
-flowchart LR
-    %%{init: {'themeVariables': { 'edgeLabelBackground': 'transparent'}}}%%
-    linkStyle default stroke:#7fdefd,stroke-width:3px,color:#7fdefd,font-size:13px,background-color:#000000
-    classDef default fill:#000000,stroke:#7fdefd,color:#7fdefd
-
-    curse("`<img class='medium curse'> Surrounding Curse`")
-    orb("`<img class='medium orb'> Annihilating Orb`")
-    pools("`<img class='medium pools'> Pools`")
-    final("End of Phase")
-
-    orb --> curse
-    curse --> pools
-    pools --> final
-```
-
-If you get an additional dash, try to bait it again towards <img class='inline arrow'>. The remaining mechanics are not threatening and should be played normally. Groups should not phase much after the final [Probability Distribution], otherwise they will struggle to remain within the enrage timer.
+If the phase continues further, you will get an additional cast of [Annihilating Orb], followed by [Surrounding Curse] and [Probability Distribution]. Solve these mechanics as with previous occurrences. Try to bait the dash towards <img class='inline arrow'> if possible. You should be phasing shortly after [Probability Distribution]: if this is not the case, you may have a DPS issue that will see you struggle with the enrage timer.
 
 <img class=divider>
 
@@ -444,9 +425,80 @@ If the phase continues further, the group will have to deal with an additional c
 
 ## Second Split Phase
 
+Any walls left over from [Worldpiercer] at the beginning of this phase are real, and will remain until they despawn naturally. Make sure to cleanse if your group has to dodge through any. Arrow markers resulting from phasing before the skill can completely cast are not real, and cannot hurt you.
+
+Similarly to the previous split phase, you can decide to either focus down the living [Champion Weapons] and let the elementals come to you (common in achievement runs), or concentrate on [Champion Elementals] to get a faster split phase overall. <img class='inline epidemic'> [Epidemic] should be used on Vloxx once he becomes targetable, as previously said.
+
+[Champion Elementals] in this phase have more annoying attacks: in particular the [Champion Bulwark] has both a charge attack and a projectile attack that inflict <img class='inline knockback'> [Knockback] and strip boons. Try to provide <img class='inline stability'> [Stability] for the charge and <img class='inline feedback'> [Feedback] for the projectiles. Negation skills such as <img class='inline cpc'> [Corrosive Poison Cloud] do not block these attacks: full reflection is required.
+
 <img class=divider>
 
 ## Third Phase
+
+This phase is played in a more freeform manner, as it does not require much movement and adaptation from the main stack. Its main focus is on *opposition tanking*, where the <img class='inline fixate-icon'> [Fixate] will stack on the opposite side of the boss from the main group, resulting in advantageous patterns for [Excision Extremis] and less damage and mechanics to deal with overall.
+
+---
+
+#### Opening Sequence
+
+```mermaid
+flowchart LR
+    %%{init: {'themeVariables': { 'edgeLabelBackground': 'transparent'}}}%%
+    linkStyle default stroke:#7fdefd,stroke-width:3px,color:#7fdefd,font-size:13px,background-color:#000000
+    classDef default fill:#000000,stroke:#7fdefd,color:#7fdefd
+
+    greens("`<img class='medium greens'> Greens`")
+    circle("`<img class='medium swords'> Echoing Blade`")
+    port("`<img class='medium port'> Slice Through Reality`")
+    geometry("`<img class='medium geometry'> Excision Extremis`")
+
+    greens --> circle
+    circle --> port
+    port --> geometry
+```
+{: .center}
+
+Begin the phase by playing [Greens] close to the boss. [Echoing Blade] will start casting halfway through this mechanic: use reflects to block the red sword projectiles, assigning one person to each green so that the entire squad is covered. Be ready to heal or use <img class='inline august-queen'> [Tale of the August Queen] to prevent <img class='inline invuln'> [Downstates], as anyone going down at this point will not be able to take the port thus remaining stranded from the rest of the group.
+
+Immediately after the greens pop, the squad should stack inside Vloxx's hitbox to get ported by [Slice Through Reality]. Healers should use <img class='inline marshal'> [Tale of the Valiant Marshal] to provide <img class='inline stability'> [Stability] before the port, or <img class='inline stunbreak'> [Stunbreak] after.
+
+Once out of the portal, the <img class='inline fixate-icon'> [Fixate] should immediately move to the outside of the boss's hitbox, towards the arena wall. Healers should provide <img class='inline superspeed'> [Superspeed] with <img class='inline rogue'> [Tale of the Honorable Rogue] to make it easier for them to move against the push effect from [Slice Through Reality]. The rest of the squad should stack on the opposite side of Vloxx's hitbox, towards the inside of the arena.
+
+If this maneuver is done correctly, the boss will then cast [Excision Extremis] while facing *away* from the main group. This results in safe spots behind the boss, exactly where the main group is already stacking.
+
+<div markdown=block class=subtext>
+Video: difference between generated patterns when the target is in front of vs. behind the boss. This animation was generated using [Narokath's Excision Simulator](https://narokath.github.io/vloxx-guide/excision-simulator.html).
+</div>
+
+<video class='bordered center' width="80%" controls>
+<source src='../videos/excision-single-target.mp4' type='video/mp4'>
+</video>
+
+If done too slowly, the boss will cast [Excision Extremis] on the group. Players should then be ready to avoid the incoming damage by bursting heals, double dodging, or using mass invulnerability skills such as <img class='inline august-queen'> [Tale of the August Queen].
+
+---
+
+#### Opposition Tanking
+
+The phase continues using the positioning introduced in the previous section: the <img class='inline fixate-icon'> [Fixate] will stay on the outside of the boss, getting target healed by both defensive supports while baiting mechanics away from the main stack.
+
+[Division Eternal] is the most dangerous attack for them, especially when it overlaps with [Probability Distribution]. If the <img class='inline fixate-icon'> [Fixate] is too far from the boss, they will get hit multiple times, often resulting in <img class='inline invuln'> [Downstates]. This attack can be evaded by timing dodge with the boss's animation: dodge backwards when he completes his first spin, and place the puddle against the wall. If you do not have [Probability Distribution], you can also walk forward into the hitbox to completely avoid the AoE.
+
+{: .note}
+Players targeted by [Probability Distribution] should not place it against the wall, instead walking to the side of the group.
+
+Use <img class='inline cpc'> [Corrosive Poison Cloud] and <img class='inline feedback'> [Feedback] on both the <img class='inline fixate-icon'> [Fixate] and the main stack whenever [Echoing Blade] occurs. Solve [Greens] by having the <img class='inline fixate-icon'> [Fixate] stay where he is and sending players (whether it be the healers or the center group, according to your strategy) to their green.
+
+The next <img class='inline fixate-icon'> [Fixate] will usually be selected during [Echoing Blade], immediately after the second set of [Greens]. They should be ready to quickly change places with the previous <img class='inline fixate-icon'> [Fixate] in order to avoid [Division Eternal] from hitting the main stack.
+
+On the first [Division Eternal] cast after the fixate changes, the new <img class='inline fixate-icon'> [Fixate] should move through the boss's hitbox to the left side and bait the direction for [Slice Through Reality]. This prevents the boss from teleporting in place, which can lead to it gaining a large amount of <img class='inline empowered'> [Empowered]. Healers should once more provide <img class='inline stability'> [Stability]/<img class='inline stunbreak'> [Stunbreak] and <img class='inline superspeed'> [Superspeed] to facilitate repositioning after the port.
+
+{: .note}
+>The reason for porting to the side instead of back to the center of the arena is so that players have a clear indicator of where they should be stacking: <img class='inline fixate-icon'> [Fixate] on the outside and everyone else on the inside. When porting to the center, this positioning can be unclear, leading to mistakes and <img class='inline invuln'> [Downstates].
+>
+> <img class=center width='80%' src='./p3-port-bait.webp'>
+
+Play the rest of the phase following these concepts until you enter the final split.
 
 <img class=divider>
 
@@ -522,6 +574,7 @@ If the phase continues further, the group will have to deal with an additional c
 <!-- Links to buffs and debuffs -->
 [Downstating]: https://wiki.guildwars2.com/wiki/Downstate
 [Downstates]: https://wiki.guildwars2.com/wiki/Downstate
+[Downstate]: https://wiki.guildwars2.com/wiki/Downstate
 [Invulnerable]: https://wiki.guildwars2.com/wiki/Invulnerability
 [Invulnerability]: https://wiki.guildwars2.com/wiki/Invulnerability
 [Vulnerability]: https://wiki.guildwars2.com/wiki/Vulnerability
@@ -558,6 +611,7 @@ If the phase continues further, the group will have to deal with an additional c
 [Champion Elemental]: ../mechanics/index.html#elementals
 [Champion Elementals]: ../mechanics/index.html#elementals
 [Champion Cosmic Piercer]: ../mechanics/index.html#elementals
+[Champion Bulwark]: ../mechanics/index.html#elementals
 [Elite Elementals]: ../mechanics/index.html#elementals
 
 <!-- Other -->
