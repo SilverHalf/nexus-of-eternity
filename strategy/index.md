@@ -76,6 +76,9 @@ As a result, all four phases feature different mechanics and thus play quite dif
 
 Vloxx, similarly to other bosses such as [Cerus](https://silverhalf.github.io/temple-of-febe/) and [Greer](https://silverhalf.github.io/mount-balrior/greer/overview.html), will *actively* gain <img class='inline empowered'> [Empowered] stacks whenever players fail mechanics. However, unlike these other encounters, Vloxx also has several sources of *passive* gain. Left alone, the boss will gradually accumulate <img class='inline empowered'> [Empowered] until the squad wipes, due to either damage or enrage.
 
+{: .note}
+Remember that <img class='inline empowered'> [Empowered] also reduces incoming damage, unlike in other encounters.
+
 As a result, it is not sufficient to play the encounter without failing mechanics: groups are forced to actively reduce the number of <img class='inline empowered'> stacks on the boss by engaging with the <img class='inline ascension'> [Ascension] mechanic. This results in significant strategic considerations in order to efficiently aggro any [Champion Weapons] to the boss, cleave them down and CC them.
 
 When done correctly, this results in weapons granting fewer <img class='inline empowered'> [Empowered] and provides a steady source of <img class='inline ascension'> [Ascension] to offset any other gains.
@@ -221,7 +224,13 @@ Begin the fight by having one person walk into the arena and then immediately ex
 
 After the green pops, the <img class='inline fixate-icon'> [Fixate] should stand on <img class='inline circle'> to bait [Annihilating Orb] towards the [Champion Staff] on <img class='inline arrow'>. Healers should provide <img class='inline stability'> [Stability] for this mechanic using <img class='inline marshal'> [Tale of the Valiant Marshal] as it will be off-cooldown when required. <img class='inline august-queen'> [Tale of the August Queen] should also be used to protect players from the boonstrip under the orb.
 
+{: .note}
+Projectile negation can be used here to block the first [Surrounding Curse] from Vloxx if players don't want to use <img class='inline august-queen'> [Tale of the August Queen] for any reason.
+
 Provide <img class='inline superspeed'> [Superspeed] to get to the boss while jumping or dodging the shockwave from [Annihilating Orb]. Stand to the side of his hitbox in order to bait the [Champion Staff] closer and start cleaving it down. Do not stand between the boss and the arena wall: this can cause the staff to overlap completely with Vloxx's hitbox, which will cause him to walk away until they no longer overlap.
+
+{: .warning}
+The shockwave from [Annihilating Orb] can sometimes not be rendered if the player is close enough to Vloxx when he teleports. Always jump or dodge as if it was there.
 
 <img class=center width='80%' src="./p1-bait.webp">
 
@@ -233,7 +242,7 @@ Healers can immediately target the staff once it's close, so they are ready to C
 {: .warning}
 Only collect orbs if there is more than one stack of <img class='inline empowered'> [Empowered] on the boss. This is because orbs will only be generated when CCing a weapon if Vloxx has at least one <img class='inline empowered'> stack.
 
-Players targeted by [Probability Distribution] (including the <img class='inline fixate-icon'> [Fixate]) can place it down between the boss and the arena, leaving some free space closer to the boss if possible. The <img class='inline fixate-icon'> [Fixate] should then stand opposite from the rest of the group, baiting [Eternal Reflection] away from them.
+Players targeted by [Probability Distribution] (including the <img class='inline fixate-icon'> [Fixate]) can place it down between the boss and the wall of the arena, leaving some free space closer to the boss if possible. The <img class='inline fixate-icon'> [Fixate] should then stand opposite from the rest of the group, baiting [Eternal Reflection] away from them.
 
 ---
 
@@ -347,6 +356,9 @@ Immediately after the charge, the group will have to deal with [Raging Storm]. T
 2. The <img class='inline cpc'> second when the boss uses [Thousand Strikes].
 3. The <img class='inline cpc'> last when the indicators for [Probability Distribution] appear.
 
+{: .note}
+These timings are just indications of when to use the skill; you can also count six seconds between casts. 
+
 ---
 
 #### Second Sequence
@@ -437,6 +449,10 @@ Similarly to the previous split phase, you can decide to either focus down the l
 
 This phase is played in a more freeform manner, as it does not require much movement and adaptation from the main stack. Its main focus is on *opposition tanking*, where the <img class='inline fixate-icon'> [Fixate] will stack on the opposite side of the boss from the main group, resulting in advantageous patterns for [Excision Extremis] and less damage and mechanics to deal with overall.
 
+Pain points in this phase usually arise around <img class='inline fixate-icon'> [Fixation] changes:
+- The first change happens immediately after the second set of [Greens], and usually leaves enough time to react and reposition.
+- The second change happens two [Excision Extremis] casts after the second [Slice Through Reality] port, and is much more difficult to react to, often leading to <img class='inline invuln'> [Downstates].
+
 ---
 
 #### Opening Sequence
@@ -464,10 +480,10 @@ Immediately after the greens pop, the squad should stack inside Vloxx's hitbox t
 
 Once out of the portal, the <img class='inline fixate-icon'> [Fixate] should immediately move to the outside of the boss's hitbox, towards the arena wall. Healers should provide <img class='inline superspeed'> [Superspeed] with <img class='inline rogue'> [Tale of the Honorable Rogue] to make it easier for them to move against the push effect from [Slice Through Reality]. The rest of the squad should stack on the opposite side of Vloxx's hitbox, towards the inside of the arena.
 
-If this maneuver is done correctly, the boss will then cast [Excision Extremis] while facing *away* from the main group. This results in safe spots behind the boss, exactly where the main group is already stacking.
+If this maneuver is done correctly, the boss will then cast [Excision Extremis] while facing *away* from the main group. This results in safe spots behind the boss, where the main group is already stacking.
 
 <div markdown=block class=subtext>
-Video: difference between generated patterns when the target is in front of vs. behind the boss. This animation was generated using [Narokath's Excision Simulator](https://narokath.github.io/vloxx-guide/excision-simulator.html).
+Video: difference between [Excision Extremis] patterns when the target is in front of vs. behind the boss. This animation was generated using [Narokath's Excision Simulator](https://narokath.github.io/vloxx-guide/excision-simulator.html).
 </div>
 
 <video class='bordered center' width="80%" controls>
@@ -485,20 +501,24 @@ The phase continues using the positioning introduced in the previous section: th
 [Division Eternal] is the most dangerous attack for them, especially when it overlaps with [Probability Distribution]. If the <img class='inline fixate-icon'> [Fixate] is too far from the boss, they will get hit multiple times, often resulting in <img class='inline invuln'> [Downstates]. This attack can be evaded by timing dodge with the boss's animation: dodge backwards when he completes his first spin, and place the puddle against the wall. If you do not have [Probability Distribution], you can also walk forward into the hitbox to completely avoid the AoE.
 
 {: .note}
-Players targeted by [Probability Distribution] should not place it against the wall, instead walking to the side of the group.
+Non-fixated players targeted by [Probability Distribution] should not place it against the wall, instead walking to the side of the group. In general, avoid walking in front of the boss and taking unnecessary damage, unless you are <img class='inline fixate-icon'> [Fixated].
 
 Use <img class='inline cpc'> [Corrosive Poison Cloud] and <img class='inline feedback'> [Feedback] on both the <img class='inline fixate-icon'> [Fixate] and the main stack whenever [Echoing Blade] occurs. Solve [Greens] by having the <img class='inline fixate-icon'> [Fixate] stay where he is and sending players (whether it be the healers or the center group, according to your strategy) to their green.
 
-The next <img class='inline fixate-icon'> [Fixate] will usually be selected during [Echoing Blade], immediately after the second set of [Greens]. They should be ready to quickly change places with the previous <img class='inline fixate-icon'> [Fixate] in order to avoid [Division Eternal] from hitting the main stack.
+The next <img class='inline fixate-icon'> [Fixate] will usually be selected during [Echoing Blade], immediately after the second set of [Greens]. They should be ready to quickly change places with the previous <img class='inline fixate-icon'> [Fixate] in order to prevent [Division Eternal] from hitting the main stack.
 
-On the first [Division Eternal] cast after the fixate changes, the new <img class='inline fixate-icon'> [Fixate] should move through the boss's hitbox to the left side and bait the direction for [Slice Through Reality]. This prevents the boss from teleporting in place, which can lead to it gaining a large amount of <img class='inline empowered'> [Empowered]. Healers should once more provide <img class='inline stability'> [Stability]/<img class='inline stunbreak'> [Stunbreak] and <img class='inline superspeed'> [Superspeed] to facilitate repositioning after the port.
+After the first [Division Eternal] cast after the fixate change, the new <img class='inline fixate-icon'> [Fixate] should move through the boss's hitbox to the left side and bait the direction for [Slice Through Reality]. Healers should once more provide <img class='inline stability'> [Stability]/<img class='inline stunbreak'> [Stunbreak] and <img class='inline superspeed'> [Superspeed] to facilitate repositioning after the port.
 
 {: .note}
 >The reason for porting to the side instead of back to the center of the arena is so that players have a clear indicator of where they should be stacking: <img class='inline fixate-icon'> [Fixate] on the outside and everyone else on the inside. When porting to the center, this positioning can be unclear, leading to mistakes and <img class='inline invuln'> [Downstates].
 >
 > <img class=center width='80%' src='./p3-port-bait.webp'>
+>
+> Additionally, this prevents a bug where the boss teleports in place, which can lead to it gaining a large amount of <img class='inline empowered'> [Empowered].
 
-Play the rest of the phase following these concepts until you enter the final split.
+If healers used <img class='inline august-queen'> [Tale of the August Queen] on the first [Greens] of the phase, it will be off-cooldown in time for the third greens, which can be useful as they overlap with a cast of [Excision Extremis].
+
+Vloxx will change <img class='inline fixate-icon'> [Fixate] one more time, after the second cast of [Excision Extremis] following the second port. The timing for this change is tight enough that it often results in [Division Eternal] casting on the group. Players should be ready to dodge if this is the case, and healers should be prepared to out-heal and re-boon.
 
 <img class=divider>
 
@@ -520,16 +540,20 @@ This phase can be played in two ways:
 
 #### Melee Strategy
 
-This strategy takes advantage of the fact that Vloxx is facing *east* for the entirety of the phase. This means that players can stack due west (on the <img class='inline triangle'> marker) to avoid all casts of [Excision Extremis]. This requires permanent projectile reflection to manage [Raging Storm], but is otherwise very easy and grants overall higher DPS than the ranged strategy.
+This strategy takes advantage of the fact that Vloxx is facing *east* for the entirety of the phase. This means that players can stack due west (on the <img class='inline triangle'> marker) to avoid all casts of [Excision Extremis]. This requires permanent projectile reflection to manage [Raging Storm], but otherwise is fully melee and grants higher DPS than the ranged strategy.
 
-Begin the phase by solving [Greens] close to the boss. The boss is <img class='inline invuln'> [Invulnerable] at this point, so use the time to pre-stack conditions and damage any [Champion Weapons] that are still alive. Once the greens pop, everyone will stack on <img class='inline triangle'> and get ready for the projectile rotation.
-1. The first <img class='inline cpc'> [Corrosive Poison Cloud] should be used when the orbs from [Surrounding Curse] are raining down.
-2. The second should be placed during [Excision Extremis], or six seconds after the first.
+Begin the phase by solving [Greens] close to the boss. The boss is <img class='inline invuln'> [Invulnerable] at this point, so use the time to pre-stack conditions and damage any [Champion Weapons] that are still alive. Once the greens pop, stack on <img class='inline triangle'> and get ready for the projectile rotation.
+1. Use the first <img class='inline cpc'> [Corrosive Poison Cloud] when [Surrounding Curse] appears.
+2. The second should be placed during [Excision Extremis].
 3. The third should be placed when the circles from [Probability Distribution] are halfway full.
 
-All <img class='inline cpc'> [Corrosive Poison Cloud] casts should be on <img class='inline triangle'>. Players should recast the skill as soon as it comes off cooldown, prioritizing it over anything else.
+{: .note}
+These timings are just indications of when to use the skill; you can also count six seconds between casts. 
 
-[Probability Distribution] should be placed behind the group. Players should wiggle to see if they are targeted by the mechanic: many failures at this point occur due to players not realizing they are targeted.
+All <img class='inline cpc'> [Corrosive Poison Cloud] casts should be on <img class='inline triangle'>. The <img class='inline scourge'> [Scourges] should recast the skill as soon as it comes off cooldown, prioritizing it over anything else.
+
+{: .warning}
+[Probability Distribution] should be placed behind the group. Players should wiggle to see if they are targeted by the mechanic: many failures at this point occur due to players not realizing they are targeted and placing an AoE on the safe spot.
 
 Immediately after [Probability Distribution], players should bait greens. There are two ways to play the greens once they are baited.
 - *Bunker* greens are played by having all three greens overlap inside the area of a single <img class='inline cpc'> [Corrosive Poison Cloud]. This ensures that players are covered 100% of the time, but requires very precise positioning.
@@ -585,6 +609,7 @@ Stack up after the greens and continue rotating. The phase should end before the
 [Empowered]: ../mechanics/index.html#-empowered
 [Fixate]: ../mechanics/index.html#-fixate
 [Fixated]: ../mechanics/index.html#-fixate
+[Fixation]: ../mechanics/index.html#-fixate
 
 [Phase 1]: #first-phase
 [Staff Phase]: #first-phase
