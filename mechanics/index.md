@@ -113,7 +113,7 @@ flowchart TD
     empowered(["`Empowered`"])
 
     fails -->|Decrease|ascension
-    weapons -->|Increase when CC'd|ascension
+    weapons -->|Restore when CC'd|ascension
     weapons -->|Passively Increase|empowered
     splits -->|Increase|empowered
     ascension -->|Affects Inversely|empowered
@@ -128,7 +128,15 @@ flowchart TD
 ```
 {: .center}
 
-The only source of <img class='inline ascension'> [Ascension] is [Champion Weapons](#weapons): a maximum of three stacks can be gained from each by breaking their <img class='inline defiance'> [Defiance Bar] once they reach 25% maximum HP. The encounter therefore mandates a large amount of cleave and careful positioning to both reduce the time that weapons spend alive and provide a steady source of <img class='inline ascension'> [Ascension] to offset the boss' passive <img class='inline empowered'> [Empowered] gains.
+<div markdown=block class="sidebar-background">
+#### Table Explanation
+{: .center .no_toc}
+
+- [Champion Weapons] increase <img class='inline empowered'> [Empowered] as long as they remain alive.
+- Vloxx gains 10 <img class='inline empowered'> [Empowered] when he is CC'd after every split phase.
+- Failed mechanics remove <img class='inline ascension'> [Ascension], increasing <img class='inline empowered'> [Empowered].
+- [Champion Weapons], when CC'd, drop orbs that restore <img class='inline ascension'> [Ascension], decreasing <img class='inline empowered'> [Empowered]. 
+</div>
 
 ---
 
@@ -1190,6 +1198,7 @@ A champion and three Elite versions of these enemies are spawned at the beginnin
 [Champion Staff]: #weapons
 [Champion Spear]: #weapons
 [Champion Sword]: #weapons
+[Champion Weapons]: #weapons
 [Champion Elemental]: #elementals
 [Elite Elementals]: #elementals
 
