@@ -97,36 +97,7 @@ These are diametrically opposite effects that have a huge impact on the encounte
 
 The only way to curb this effect is through its opposing mechanic, <img class='inline ascension'> [Ascension]. This is a buff applied to players, stacking up to 10. Losing any amount of <img class='inline ascension'> [Ascension] results in the boss gaining the same amount of <img class='inline empowered'> [Empowered], but the opposite is also true: gaining <img class='inline ascension'> [Ascension] is the only way of reducing <img class='inline empowered'> [Empowered].
 
-```mermaid
-flowchart TD
-    %%{init: {'themeVariables': { 'edgeLabelBackground': 'transparent'}}}%%
-    linkStyle default stroke:#7fdefd,stroke-width:3px,color:#7fdefd,font-size:13px,background-color:#000000
-    classDef invis fill:#000000,stroke:#000000,color:#000000
-    classDef red fill:#590000,stroke-width:0,color:#fff
-    classDef blue fill:#0072c9,stroke-width:0,color:#fff
-    classDef default fill:#000000,stroke:#7fdefd,color:#7fdefd
-
-    fails(Failed Mechanics)
-    weapons(Champion Weapons)
-    splits(Split Phases)
-    ascension(["`Ascension`"])
-    empowered(["`Empowered`"])
-
-    fails -->|Decrease|ascension
-    weapons -->|Restore when CC'd|ascension
-    weapons -->|Passively Increase|empowered
-    splits -->|Increase|empowered
-    ascension -->|Affects Inversely|empowered
-
-    class empowered red
-    class ascension blue
-
-    click ascension "#-ascension"
-    click empowered "#-empowered"
-    click splits "#split-phases"
-    click weapons "#weapons"
-```
-{: .center}
+<img class='center' width='80%' src='./empowered.svg'>
 
 <div markdown=block class="sidebar-background">
 #### Table Explanation
@@ -135,7 +106,7 @@ flowchart TD
 - [Champion Weapons] increase <img class='inline empowered'> [Empowered] as long as they remain alive.
 - Vloxx gains 10 <img class='inline empowered'> [Empowered] when he is CC'd after every split phase.
 - Failed mechanics remove <img class='inline ascension'> [Ascension], increasing <img class='inline empowered'> [Empowered].
-- [Champion Weapons], when CC'd, drop orbs that restore <img class='inline ascension'> [Ascension], decreasing <img class='inline empowered'> [Empowered]. 
+- [Champion Weapons], when CC'd, drop orbs that restore <img class='inline ascension'> [Ascension] when picked up, decreasing <img class='inline empowered'> [Empowered]. 
 </div>
 
 ---
@@ -152,21 +123,22 @@ The random nature of this selection means that players have to be ready to impro
 
 A brief description of the primary attacks performed by Vloxx in the encounter. Click on a mechanic to view additional information.
 
-|**Mechanic**|**Phase**|**Common Name**|**Brief Description**|
+|Mechanic|Phase|Common Name|Brief Description|
+|---|---|---|---|
 | [Judgement of Eternity] | All | Greens | Three greens requiring three people each. |
 | [Probability Distribution] | All | Pools, Spreads | Three large AoEs that leave lingering pools. |
-| [Annihilating Orb] | <img class='inline staff'> | Orb, Teleport | Launches a massive orb in a line, then teleports to its final location. |
-| [Ascension's Sacrifice] | <img class='inline staff'> | Chains | Targets players with chains that require a friend. |
-| [Eternal Reflection] | <img class='inline staff'> | Cone, Barrage | Launches a barrage of exploding projectiles in a cone. |
-| [Surrounding Curse] | <img class='inline staff'> <img class='inline perfect-form'> | Small AoEs | Summons a rain of projectiles on the group. |
-| [Cosmic Charge] | <img class='inline spear'> | Charge | Charges in a line, leaving damaging pools on its trail. |
-| [Raging Storm] | <img class='inline spear'> <img class='inline perfect-form'> | Spears | Launches a series of spears that <img class='inline knockback'> [Knockback] and leave lingering pools. |
-| [Thousand Strikes] | <img class='inline spear'> | Cone | A barrage of spear thrusts in a cone. |
-| [Worldpiercer] | <img class='inline spear'> | Walls, Pizza | Six walls divide the arena into six slices. |
-| [Division Eternal] | <img class='inline sword'> | Rectangle | Large rectangular damaging AoE. |
-| [Echoing Blade] | <img class='inline sword'> | Circle, Swords | Circular attack that launches rotating sword projectiles. |
-| [Excision Extremis] | <img class='inline sword'> <img class='inline perfect-form'> | Geometry, Bladestorm | Large amount of overlapping semicircular AoE damage and boonstrip. |
-| [Slice Through Reality] | <img class='inline sword'> | Teleport, Suction | Teleport skill that leaves a rift that sucks in players. |
+| [Annihilating Orb] | Staff | Orb, Teleport | Launches a massive orb in a line, then teleports to its final location. |
+| [Ascension's Sacrifice] | Staff | Chains | Targets players with chains that require a friend. |
+| [Eternal Reflection] | Staff | Cone, Barrage | Launches a barrage of exploding projectiles in a cone. |
+| [Surrounding Curse] | Staff, Final | Small AoEs | Summons a rain of projectiles on the group. |
+| [Cosmic Charge] | Spear | Charge | Charges in a line, leaving damaging pools on its trail. |
+| [Raging Storm] | Spear, Final | Spears | Launches a series of spears that <img class='inline knockback'> [Knockback] and leave lingering pools. |
+| [Thousand Strikes] | Spear | Cone | A barrage of spear thrusts in a cone. |
+| [Worldpiercer] | Spear | Walls, Pizza | Six walls divide the arena into six slices. |
+| [Division Eternal] | Sword | Rectangle | Large rectangular damaging AoE. |
+| [Echoing Blade] | Sword | Circle, Swords | Circular attack that launches rotating sword projectiles. |
+| [Excision Extremis] | Sword, Final | Geometry, Bladestorm | Large amount of overlapping semicircular AoE damage and boonstrip. |
+| [Slice Through Reality] | Sword | Teleport, Suction | Teleport skill that leaves a rift that sucks in players. |
 
 <img class='divider'>
 
