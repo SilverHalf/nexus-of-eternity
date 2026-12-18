@@ -11,9 +11,9 @@ nav_order: 2
 
 This page contains a detailed reference of the various attacks and mechanics present in the encounter. It is structured into the following sections:
 1. [Overview](#overview) - basic description of the fight and its main points.
-2. [Structure](#fight-structure) - analysis of fight structure, transitions and difference between phases.
+2. [Structure](#fight-structure) - analysis of encounter's phases and transitions.
 3. [Mechanics](#general-mechanics) - description of all mechanics in the encounter, divided by phase.
-4. [Enemies](#enemies) - description of all minor adds and enemies appearing in the encounter.
+4. [Enemies](#enemies) - description of all minor adds and enemies in the encounter.
 
 <details>
 <summary><b>Table of Contents</b></summary>
@@ -83,7 +83,7 @@ Vloxx's behaviour is based on a priority-cooldown system:
 
 While this is similar in concept to bosses such as [Greer](https://silverhalf.github.io/mount-balrior/greer/overview.html) and [Ura](https://silverhalf.github.io/mount-balrior/ura/overview.html), in practice Vloxx's relatively short cooldowns and absence of skill interruptions means the boss will usually present the same order of mechanics consistently for each phase.
 
-Exceptions to this standard order occur in high DPS situations, where skills do not have the time to come off-cooldown after split phases, and in situations where the boss cannot properly select targets.
+Exceptions to this standard order occur in high DPS situations, where skills do not have the time to come off-cooldown after split phases, and in situations where the boss cannot properly select targets or self-interrupts to reposition.
 
 Vloxx is fully mobile and makes use of both skills and normal movement to reposition and hit targets with his mechanics.
 
@@ -93,48 +93,27 @@ Vloxx is fully mobile and makes use of both skills and normal movement to reposi
 
 These are diametrically opposite effects that have a huge impact on the encounter.
 
-<img class='inline empowered'> [Empowered], similar to other bosses such as [Cerus](https://silverhalf.github.io/temple-of-febe/) and [Greer](https://silverhalf.github.io/mount-balrior/greer/overview.html), increases Vloxx's outgoing damage, and is gained whenever players fail mechanics. However, unlike these encounters, it also *reduces* incoming damage, making it vastly more dangerous, and the boss will passively gain it from several sources, making it impossible to prevent him from acquiring a certain number of stacks.
+<img class='inline empowered'> [Empowered], similar to other bosses such as [Cerus](https://silverhalf.github.io/temple-of-febe/) and [Greer](https://silverhalf.github.io/mount-balrior/greer/overview.html), increases Vloxx's outgoing damage, and is gained whenever players fail mechanics. However, unlike these encounters, it also *reduces* incoming damage, making it vastly more dangerous. Furthermore, Vloxx will passively gain it from several sources, making it impossible to prevent him from acquiring stacks.
 
 The only way to curb this effect is through its opposing mechanic, <img class='inline ascension'> [Ascension]. This is a buff applied to players, stacking up to 10. Losing any amount of <img class='inline ascension'> [Ascension] results in the boss gaining the same amount of <img class='inline empowered'> [Empowered], but the opposite is also true: gaining <img class='inline ascension'> [Ascension] is the only way of reducing <img class='inline empowered'> [Empowered].
 
-```mermaid
-flowchart TD
-    %%{init: {'themeVariables': { 'edgeLabelBackground': 'transparent'}}}%%
-    linkStyle default stroke:#7fdefd,stroke-width:3px,color:#7fdefd,font-size:13px,background-color:#000000
-    classDef invis fill:#000000,stroke:#000000,color:#000000
-    classDef red fill:#590000,stroke-width:0,color:#fff
-    classDef blue fill:#0072c9,stroke-width:0,color:#fff
-    classDef default fill:#000000,stroke:#7fdefd,color:#7fdefd
+<img class='center' width='80%' src='./empowered.svg'>
 
-    fails(Failed Mechanics)
-    weapons(Champion Weapons)
-    splits(Split Phases)
-    ascension(["`Ascension`"])
-    empowered(["`Empowered`"])
+<div markdown=block class="sidebar-background">
+#### Table Explanation
+{: .center .no_toc}
 
-    fails -->|Decrease|ascension
-    weapons -->|Increase when CC'd|ascension
-    weapons -->|Passively Increase|empowered
-    splits -->|Increase|empowered
-    ascension -->|Affects Inversely|empowered
-
-    class empowered red
-    class ascension blue
-
-    click ascension "#-ascension"
-    click empowered "#-empowered"
-    click splits "#split-phases"
-    click weapons "#weapons"
-```
-{: .center}
-
-The only source of <img class='inline ascension'> [Ascension] is [Champion Weapons](#weapons): a maximum of three stacks can be gained from each by breaking their <img class='inline defiance'> [Defiance Bar] once they reach 25% maximum HP. The encounter therefore mandates a large amount of cleave and careful positioning to both reduce the time that weapons spend alive and provide a steady source of <img class='inline ascension'> [Ascension] to offset the boss' passive <img class='inline empowered'> [Empowered] gains.
+- [Champion Weapons] increase <img class='inline empowered'> [Empowered] as long as they remain alive.
+- Vloxx gains 10 <img class='inline empowered'> [Empowered] when he is CC'd after every split phase.
+- Failed mechanics remove <img class='inline ascension'> [Ascension], increasing <img class='inline empowered'> [Empowered].
+- [Champion Weapons], when CC'd, drop orbs that restore <img class='inline ascension'> [Ascension] when picked up, decreasing <img class='inline empowered'> [Empowered]. 
+</div>
 
 ---
 
 #### Fixation
 
-Much of Vloxx's skill targeting is based on the fixation mechanic. Vloxx will select a <img class='inline fixate-icon'> [Fixated] player at the beginning of the fight, who then becomes the focus of most of his mechanics. Vloxx will then periodically swap his target to another random player.
+Much of Vloxx's skill targeting is based on the fixation mechanic. Vloxx will select a <img class='inline fixate-icon'> [Fixated] player at the beginning of each phase, who then becomes the focus of most of his mechanics. Vloxx will then periodically swap his target to another random player.
 
 The random nature of this selection means that players have to be ready to improvise and reposition rapidly in response to changes, especially when dealing with [Judgement of Eternity] and [Excision Extremis], which can both potentially end a run if mismanaged.
 
@@ -144,27 +123,28 @@ The random nature of this selection means that players have to be ready to impro
 
 A brief description of the primary attacks performed by Vloxx in the encounter. Click on a mechanic to view additional information.
 
-|**Mechanic**|**Phase**|**Common Name**|**Brief Description**|
+|Mechanic|Phase|Common Name|Brief Description|
+|---|---|---|---|
 | [Judgement of Eternity] | All | Greens | Three greens requiring three people each. |
 | [Probability Distribution] | All | Pools, Spreads | Three large AoEs that leave lingering pools. |
-| [Annihilating Orb] | <img class='inline staff'> | Orb, Teleport | Launches a massive orb in a line, then teleports to its final location. |
-| [Ascension's Sacrifice] | <img class='inline staff'> | Chains | Targets players with chains that require a friend. |
-| [Eternal Reflection] | <img class='inline staff'> | Cone, Barrage | Launches a barrage of exploding projectiles in a cone. |
-| [Surrounding Curse] | <img class='inline staff'> <img class='inline perfect-form'> | Small AoEs | Summons a rain of projectiles on the group. |
-| [Cosmic Charge] | <img class='inline spear'> | Charge | Charges in a line, leaving damaging pools on its trail. |
-| [Raging Storm] | <img class='inline spear'> <img class='inline perfect-form'> | Spears | Launches a series of spears that <img class='inline knockback'> [Knockback] and leave lingering pools. |
-| [Thousand Strikes] | <img class='inline spear'> | Cone | A barrage of spear thrusts in a cone. |
-| [Worldpiercer] | <img class='inline spear'> | Walls, Pizza | Six walls divide the arena into six slices. |
-| [Division Eternal] | <img class='inline sword'> | Rectangle | Large rectangular damaging AoE. |
-| [Echoing Blade] | <img class='inline sword'> | Circle, Swords | Circular attack that launches rotating sword projectiles. |
-| [Excision Extremis] | <img class='inline sword'> <img class='inline perfect-form'> | Geometry, Bladestorm | Large amount of overlapping semicircular AoE damage and boonstrip. |
-| [Slice Through Reality] | <img class='inline sword'> | Teleport, Suction | Teleport skill that leaves a rift that sucks in players. |
+| [Annihilating Orb] | Staff | Orb, Teleport | Launches a massive orb in a line, then teleports to its final location. |
+| [Ascension's Sacrifice] | Staff | Chains | Targets players with chains that require a friend. |
+| [Eternal Reflection] | Staff | Cone, Barrage | Launches a barrage of exploding projectiles in a cone. |
+| [Surrounding Curse] | Staff, Final | Small AoEs | Summons a rain of projectiles on the group. |
+| [Cosmic Charge] | Spear | Charge | Charges in a line, leaving damaging pools on its trail. |
+| [Raging Storm] | Spear, Final | Spears | Launches a series of spears that <img class='inline knockback'> [Knockback] and leave lingering pools. |
+| [Thousand Strikes] | Spear | Cone | A barrage of spear thrusts in a cone. |
+| [Worldpiercer] | Spear | Walls, Pizza | Six walls divide the arena into six slices. |
+| [Division Eternal] | Sword | Rectangle | Large rectangular damaging AoE. |
+| [Echoing Blade] | Sword | Circle, Swords | Circular attack that launches rotating sword projectiles. |
+| [Excision Extremis] | Sword, Final | Geometry, Bladestorm | Large amount of overlapping semicircular AoE damage and boonstrip. |
+| [Slice Through Reality] | Sword | Teleport, Suction | Teleport skill that leaves a rift that sucks in players. |
 
 <img class='divider'>
 
 ## Fight Structure
 
-The battle against Vloxx is divided into three main phases, three split phases and a final phase, following the same structure as recent releases such as the [Temple of Febe](https://silverhalf.github.io/temple-of-febe) and [Mount Balrior](https://silverhalf.github.io/mount-balrior) encounters.
+The battle against Vloxx is divided into three main phases, three split phases and a final phase, following the same structure as encounters such as [Temple of Febe](https://silverhalf.github.io/temple-of-febe) and the [Mount Balrior](https://silverhalf.github.io/mount-balrior) bosses.
 
 ---
 
@@ -351,6 +331,8 @@ Unlike the rest of the encounter, the order of mechanics in this phase is 100% c
 Graphic inspired by [elisethechemist's Vloxx Field Guide](https://elisethechemist.com/INT/Vloxx_CM_Field_Guide_dark.html) and built with research from arcdps logs.
 </div>
 
+Notice the overlap of all skills at 63 seconds: this is a soft limit on the overall phase duration, as this situation is extremely difficult to deal with.
+
 </div>
 </details>
 
@@ -358,7 +340,11 @@ Graphic inspired by [elisethechemist's Vloxx Field Guide](https://elisethechemis
 
 ### Split Phases
 
-Each split phase starts with Vloxx teleporting to the center of the arena and gaining <img class='inline defensive'> [Defensive Inspiration](), making them <img class='inline invuln'> [Invulnerable]. An enemy champion will them spawn, along with two elites. The type of enemy depends on the phase:
+Each split phase starts with Vloxx becoming untargetable and teleporting to the center of the arena. Any skills that are casting will be interrupted without effect. Most lingering effects will also despawn, including AoEs from [Cosmic Charge], [Probability Distribution] and [Raging Storm]. [Worldpiercer] walls, however, can persist into the split phase until they disappear naturally.
+
+After a moment, Vloxx will become targetable once more and gain <img class='inline defensive'> [Defensive Inspiration](), making him <img class='inline invuln'> [Invulnerable]. In the brief period before this occurs, he will continue taking damage from conditions.
+
+An enemy champion will spawn shortly after the transition, along with three elites. The type of enemy depends on the phase:
 - 70% - [Cosmic Piercer](#split-phase-enemies) champion and elites.
 - 40% - [Cosmic Bulwark](#split-phase-enemies) champion, [Cosmic Piercer](#split-phase-enemies) elites.
 - 10% - [Cosmic Sunderer](#split-phase-enemies) champion, [Cosmic Piercer](#split-phase-enemies) and [Cosmic Bulwark](#split-phase-enemies) elites.
@@ -385,7 +371,7 @@ These mechanics are present for the entirety of the fight independent of the pha
 
 ### <img class='inline empowered'> Empowered
 
-<img class='inline empowered'> [Empowered] is an effect gained by Vloxx from several sources over the course of the encounter. Each stack grants him 5% increased outgoing damage and 1% reduced incoming damage, stacking additively. Additionally, Vloxx starts gaining boons at certain stack thresholds:
+Vloxx can gain multiple stacks of this effect, with each one granting him 5% increased outgoing damage and 1% reduced incoming damage, calculated additively. Additionally, he will start gaining boons at certain stack thresholds:
 - At 5 <img class='inline empowered'> stacks, he periodically gains <img class='inline might'> [Might].
 - At 15 <img class='inline empowered'> stacks, he periodically gains 25 <img class='inline might'> [Might].
 - At 50 <img class='inline empowered'> stacks, he periodically gains <img class='inline resolution'> [Resolution].
@@ -393,11 +379,11 @@ These mechanics are present for the entirety of the fight independent of the pha
 
 Vloxx can gain <img class='inline empowered'> [Empowered] in three ways:
 - [Champion Weapons](#weapons) will grant him one <img class='inline empowered'> stack 24 seconds after spawning and one additional <img class='inline empowered'> stack at 20 second intervals following.
-- [Visions of Eternity] will grant him 10 <img class='inline empowered'> stacks when he either completes the cast or his <img class='inline defiance'> [Defiance Bar] is broken.
+- [Visions of Eternity] will grant him 10 <img class='inline empowered'> stacks when his <img class='inline defiance'> [Defiance Bar] is broken.
 - Whenever a player loses one or more stacks of <img class='inline ascension'> [Ascension], Vloxx will gain an equivalent number of <img class='inline empowered'> [Empowered].
 
 {: .note}
-This counts dead players as well, since they "lose" 10 <img class='inline ascension'> stacks on dying. Vloxx will therefore gain 10 <img class='inline empowered'> [Empowered] for each dead player.
+This counts dead players as well, since they "lose" 10 <img class='inline ascension'> stacks when defeated. Vloxx will therefore gain 10 <img class='inline empowered'> [Empowered] for each dead player.
 
 Additionally, whenever a player gains a stack of <img class='inline ascension'> [Ascension], Vloxx will *lose* a stack of <img class='inline empowered'> [Empowered].
 
@@ -409,7 +395,7 @@ Additionally, whenever a player gains a stack of <img class='inline ascension'> 
 
 Players *lose* <img class='inline ascension'> stacks whenever they fail certain mechanics:
 - [Judgement of Eternity] - every player inside a green when it fails loses 3 <img class='inline ascension'> stacks.
-- [Ascension's Sacrifice] - if a chain fails, the chained player loses a <img class='inline ascension'> stack.
+- [Ascension's Sacrifice] - if a chain fails, every player inside its green area loses a <img class='inline ascension'> stack.
 - [Slice Through Reality] - every player that is dragged into the teleport area after it spawns loses a <img class='inline ascension'> stack.
 
 Whenever a player loses <img class='inline ascension'> stacks, Vloxx will gain the same number of <img class='inline empowered'> [Empowered].
@@ -515,9 +501,9 @@ Whenever the <img class='inline fixate-icon'> [Fixate] is one of the healers, th
 
 </div>
 
-Targets the <img class='inline fixate-icon'> [Fixate] and two additional random players with large tracking AoEs. After following their targets for five seconds, they will become stationary and explode three second later, dealing moderate damage and inflicting <img class='inline knockback'> [Knockback] and <img class='inline poison'> [Poison] to any players in the area and turning into stationary pools.
+Targets the <img class='inline fixate-icon'> [Fixate] and two additional random players with large tracking AoEs. After five seconds, these become stationary and drop at their player's current position. They explode three seconds later, dealing moderate damage, inflicting <img class='inline knockback'> [Knockback] and <img class='inline poison'> [Poison] to any players in the area and turning into stationary pools.
 
-Pools two pulse damage and inflict <img class='inline cripple'> [Crippled], and last for two minutes or until the next phase change.
+Pools pulse damage and <img class='inline cripple'> [Crippled], and last for two minutes or until the next phase transition.
 
 #### Strategy
 {: .no_toc}
@@ -558,7 +544,7 @@ These attacks can be used by Vloxx during the first phase or the final phase, or
 
 </div>
 
-Launches a massive orb towards the <img class='inline fixate-icon'> [Fixated] player, indicating the direction with a large arrow. The orb inflicts <img class='inline slow'> [Slow], <img class='inline burning'> [Burning] and <img class='inline knockback'> [Knockback] and strips boons from players in its area, represented by a red aura. Once it reaches its maximum range of 1500 units, Vloxx teleports to it, unleashing a shockwave that deals damage and inflicts <img class='inline knockback'> [Knockback].
+Launches a massive orb towards the <img class='inline fixate-icon'> [Fixated] player, highlighting the direction with a large arrow indicator. The orb inflicts <img class='inline slow'> [Slow], <img class='inline burning'> [Burning] and <img class='inline knockback'> [Knockback] and strips boons from players in its area, shown by a red aura. Once it reaches its maximum range of 1500 units, Vloxx teleports to it, unleashing a shockwave that deals damage and inflicts <img class='inline knockback'> [Knockback].
 
 After teleporting, Vloxx will maintain an aura for a few seconds that continues to <img class='inline knockback'> [Knockback] and <img class='inline slow'> [Slow] players.
 
@@ -567,7 +553,7 @@ There is a common bug where the shockwave from this attack is invisible. Always 
 
 #### Strategy
 {: .no_toc}
-Supports should provide <img class='inline aegis'> [Aegis] or <img class='inline stability'> [Stability] for the initial <img class='inline knockback'> [Knockback] and ideally also for the secondary shockwave. <img class='inline superspeed'> [Superspeed] is also extremely useful to increase damage uptime and improve positioning.
+Supports should provide <img class='inline aegis'> [Aegis] or <img class='inline stability'> [Stability] for the initial <img class='inline knockback'> [Knockback] and ideally also for the secondary shockwave. <img class='inline august-queen'> [Tale of the August Queen] and <img class='inline aegis'> [Aegis] can be used to prevent the boonstrip. <img class='inline superspeed'> [Superspeed] is also extremely useful to increase damage uptime and improve positioning.
 
 ---
 
@@ -592,9 +578,9 @@ Supports should provide <img class='inline aegis'> [Aegis] or <img class='inline
 
 </div>
 
-Three players, including the <img class='inline fixate-icon'> [Fixate], will get targeted by chains. These <img class='inline float'> [Float] and push away the chained player, summoning a small green below them that requires two players to solve. Failing to solve a green will <img class='inline float'> [Float] the chained player a second time and remove a stack of <img class='inline ascension'> [Ascension] from them.
+Three players, including the <img class='inline fixate-icon'> [Fixate], will get targeted by chains. These <img class='inline float'> [Float] and push away the chained player, summoning a small green below them that requires two players to solve. Failing to solve a green will <img class='inline float'> [Float] the chained player a second time and remove a stack of <img class='inline ascension'> [Ascension] from everyone in its area.
 
-Players standing in multiple greens will go <img class='inline invuln'> [Downstate]. This cannot be prevented by damage immunity or invulnerability effects such as <img class='inline no-yield'> [We Will Never Yield!] or <img class='inline august-queen'> [Tale of the August Queen], unlike other similar mechanics.
+Players standing in multiple greens will go <img class='inline invuln'> [Downstate]. This cannot be prevented by damage immunity or invulnerability effects such as <img class='inline no-yield'> [We Will Never Yield!] or <img class='inline august-queen'> [Tale of the August Queen], unlike other similar mechanics. Additionally, they are not counted as being inside either green, possibly leading them to fail.
 
 #### Strategy
 {: .no_toc}
@@ -614,7 +600,7 @@ To improve damage uptime overall, supports should <img class='inline stunbreak'>
 
 <div class='adapt-width' markdown=block>
 
-|*Common Name*| Fan, Cone, "Who is reflecting?!" |
+|*Common Name*| Fan, Cone, Barrage |
 |*Used By*| Vloxx, [Champion Staff] |
 |*Used in Phases*| [Phase 1] |
 |*Cooldown*| est. 9 seconds |
@@ -695,11 +681,11 @@ These attacks can be used by Vloxx during the second phase or the final phase, o
 
 </div>
 
-Targets the <img class='inline fixate-icon'> [Fixate] with a large orange arrow. After a brief pause, charges forward for 1500 units, dealing moderate damage, inflicting <img class='inline knockback'> [Knockback] and leaving behind a trail of lingering puddles. These corrupt boons and inflict <img class='inline cripple'> [Crippled] and <img class='inline burning'> [Burning].
+Targets the <img class='inline fixate-icon'> [Fixate] with a large orange arrow. After a brief pause, charges forward for 1500 units, dealing moderate damage, corrupting boons, inflicting <img class='inline knockback'> [Knockback] and leaving behind a trail of lingering puddles. These inflict <img class='inline cripple'> [Crippled] and <img class='inline burning'> [Burning].
 
 #### Strategy
 {: .no_toc}
-This attack often occurs simultaneously with [Judgement of Eternity], making it extremely important to avoid <img class='inline knockback'> [Knockback] affecting player positioning. <img class='inline stability'> [Stability] is thus extremely important, as the dash hits multiple times. The trail itself also strips boons, so if players have to stand inside it, the only surefire way to mitigate this mechanic becomes mass <img class='inline invuln'> [Invulnerability] with <img class='inline august-queen'> [Tale of the August Queen].
+This attack often occurs simultaneously with [Judgement of Eternity], making it extremely important to avoid <img class='inline knockback'> [Knockback] affecting player positioning. <img class='inline stability'> [Stability] is thus essential, as the dash hits multiple times. It also strips boons, which can be prevented by providing <img class='inline aegis'> [Aegis] (which in turn can be stripped by the trail if players linger in it) or with <img class='inline august-queen'> [Tale of the August Queen].
 
 ---
 
@@ -724,9 +710,9 @@ This attack often occurs simultaneously with [Judgement of Eternity], making it 
 
 </div>
 
-Targets the <img class='inline fixate-icon'> [Fixate] with a barrage of 16 spears at 1 second intervals. Each spear explodes in a small AoE on hitting the floor, dealing moderate damage, inflicting <img class='inline knockback'> [Knockback] and leaving behind a lingering puddle. This puddle deals moderate damage and strips boons.
+Targets the <img class='inline fixate-icon'> [Fixate] with a barrage of 16 spears at 1 second intervals. Each spear explodes in a small AoE upon hitting the floor, dealing moderate damage, inflicting <img class='inline knockback'> [Knockback] and leaving behind a lingering puddle, which pulses moderate damage and strips boons.
 
-Spears are projectiles and thus affected by projectile disruption.
+Spears are projectiles and thus are affected by projectile disruption effects.
 
 #### Final Phase
 {: .no_toc}
@@ -737,7 +723,7 @@ Spears are no longer affected by projectile disruption during the final phase.
 
 #### Strategy
 {: .no_toc}
-The most common way to mitigate this mechanic is by defining a rotation of projectile disruption skills to maintain coverage throughout the duration of the mechanic. This commonly involves four people in sequence, each one using skills such as <img class='inline feedback'> [Feedback] and <img class='inline cpc'> [Corrosive Poison Cloud].
+The most common way to mitigate this mechanic is to maintain constant projectile disruption while the skill is active. This can be done either by a solo bubble, such as a heal <img class='inline vindicator'> [Vindicator], or by chaining multiple individual disruption effects in sequence. This is usually done by three <img class='inline scourge'> [Scourges] running <img class='inline cpc'> [Corrosive Poison Cloud].
 
 ---
 
@@ -797,6 +783,8 @@ Walls persist for 10 seconds, and are not removed on phase changes.
 {: .no_toc}
 This attack has a very long telegraph, leaving players with a lot of time to position inside one of the "slices" before they're cut off. It's important for the entire squad to be inside the same slice to solve mechanics such as [Raging Storm] and [Judgement of Eternity].
 
+Since the attack targets the <img class='inline fixate-icon'> [Fixate], it's common practice to have them stand slightly to the side beforehand so as to bait it off the main group.
+
 <img class=divider>
 
 ## Sword Attacks
@@ -804,9 +792,9 @@ This attack has a very long telegraph, leaving players with a lot of time to pos
 These attacks can be used by Vloxx during the third phase or the final phase, or by the [Champion Sword].
 
 |**Mechanic**|**Common Name**|**Brief Description**|
-| [Division Eternal] | Rectangle | Large rectangular damaging AoE. |
-| [Echoing Blade] | Circle | Circular attack that launches rotating sword projectiles. |
-| [Excision Extremis] | Blades, Storm | Large amount of overlapping semicircular AoE damage and boonstrip. |
+| [Division Eternal] | Rectangle, Big Sword | Large rectangular damaging AoE. |
+| [Echoing Blade] | Circle, Red Swords | Circular attack that launches rotating sword projectiles. |
+| [Excision Extremis] | Blades, Storm | Large amount of overlapping semicircular damaging AoEs. |
 | [Slice Through Reality] | Teleport, Suction | Teleport skill that leaves a rift that sucks in players. |
 
 ---
@@ -823,7 +811,7 @@ These attacks can be used by Vloxx during the third phase or the final phase, or
 
 <div class='adapt-width' markdown=block>
 
-|*Common Name*| Rectangle |
+|*Common Name*| Rectangle, Big Sword |
 |*Used By*| Vloxx, [Champion Sword] |
 |*Used in Phases*| [Phase 3] |
 |*Cooldown*| 5 seconds |
@@ -895,7 +883,7 @@ Players should try to dodge at least some of the damage from this skill, especia
 
 </div>
 
-Large scale attack consisting of a storm of overlapping semicircular AoEs with a radius of 250 units. These deal moderate damage after a delay, inflicting <img class='inline cripple'> [Crippled] and <img class='inline bleeding'> [Bleeding] and stripping boons with an internal cooldown of 2 seconds. While individual attacks are not dangerous, the cumulative damage from multiple hits can quickly become threatening.
+Large scale attack consisting of a storm of 16 (12 in the final phase) overlapping semicircular AoEs with a radius of 250 units. These deal moderate damage after a delay, inflicting <img class='inline cripple'> [Crippled] and <img class='inline bleeding'> [Bleeding] and stripping boons with an internal cooldown of 2 seconds. While individual attacks are not dangerous, the cumulative damage from multiple hits can quickly become threatening.
 
 Vloxx will randomly select four targets for this attack (three in [phase 4]), while the [Champion Sword] will always select only one. Each target will then generate four semicircular sword swipes, resulting in 16 attacks in [phase 3], 12 in [phase 4], and 4 from the [Champion Sword].
 
@@ -1061,11 +1049,13 @@ Spawns at the beginning of the second split phase (40%). Can use the skills: [Di
 | **Armor** | 2597 (standard) |
 | **Hitbox** | 100 (small) |
 
-Champion weapons spawn in before the main phase associated with their form. When killed, they will respawn 40 seconds later as long as there is at least one stack of <img class='inline empowered'> [Empowered] on the boss. They will always spawn and respawn at the same locations in the arena.
+Champion weapons spawn in before the main phase associated with their form. When killed, they will respawn 40 seconds later. They will always spawn and respawn at the same locations in the arena.
 
 <img class=center width="60%" src='./weapon-spawns.webp'>
 
-Weapon behaviour mainly consists in attempting to get in range of a player, then casting one of their available skills. Both the *Spear* and *Sword* are melee, and will attempt to get into melee range to attack. The *Staff* instead is ranged, and will stop at around 300 units from its target. Weapons will remain active as long as they are alive, continuously harassing the group through the entirety of the split phases and transitions up until the fight end.
+Weapon behaviour mainly consists in attempting to get in range of a player, then casting one of their available skills. Both the *Spear* and *Sword* are melee, and will attempt to get into melee range to attack. The *Staff* instead is ranged, and will stop at around 300 units from its target.
+
+Weapons will remain active as long as they are alive, persisting through transitions and split phases until they are dealt with or the fight ends.
 
 Weapons will grant Vloxx a stack of <img class='inline empowered'> [Empowered] 24 seconds after spawning, and at 20 second intervals following.
 
@@ -1074,7 +1064,7 @@ This means that weapons should be killed at most 84 seconds after spawning to re
 
 Weapons gain a CC bar at 25% HP. When this bar is broken they will spawn in three orbs that grant a stack of <img class='inline ascension'> [Ascension] when picked up by a player, removing a stack of <img class='inline empowered'> [Empowered] from Vloxx. These orbs can only be spawned once per add, and persist for 2 minutes before de-spawning.
 
-{. warning}
+{: .warning}
 Weapons will only spawn orbs if Vloxx has at least one stack of <img class='inline empowered'> [Empowered].
 
 ---
@@ -1152,6 +1142,8 @@ A champion and three Elite versions of these enemies are spawned at the beginnin
 [Phase 4]: #10---0---perfect-form
 
 <!-- Links to classes and specializations -->
+[Vindicator]: https://wiki.guildwars2.com/wiki/Vindicator
+[Scourges]: https://wiki.guildwars2.com/wiki/Scourges
 
 <!-- Links to player skills -->
 [Feedback]: https://wiki.guildwars2.com/wiki/Feedback
@@ -1190,6 +1182,7 @@ A champion and three Elite versions of these enemies are spawned at the beginnin
 [Champion Staff]: #weapons
 [Champion Spear]: #weapons
 [Champion Sword]: #weapons
+[Champion Weapons]: #weapons
 [Champion Elemental]: #elementals
 [Elite Elementals]: #elementals
 
