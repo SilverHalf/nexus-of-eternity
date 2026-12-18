@@ -119,6 +119,21 @@ The random nature of this selection means that players have to be ready to impro
 
 ---
 
+#### Legendary Mode
+
+Enabling the Legendary Mode on the Nexus of Eternity will make the following changes to the encounter:
+- Vloxx's HP will increase by 21% to 102'777'208.
+- [Split Phases](#split-phases) will spawn four [Champion Elementals] instead of one champion and three elites.
+- [Echoing Blade] projectiles can no longer be blocked.
+- [Raging Storm] projectiles can no longer be blocked during the [final phase](#10---0---perfect-form).
+
+These changes noticeably increase the difficulty of the encounter, requiring an optimized composition with high DPS to clear. Players aiming for the Legendary Mode are recommended to first clear the Challenge Mode to get familiar with Vloxx's mechanics and attacks.
+
+{: .note}
+Groups wishing to train for LCM can take advantage of a bug where enabling the Legendary Mode and then disabling it upgrades [Echoing Blade] and [Raging Storm] to their legendary versions without the rest of the encounter being impacted.
+
+---
+
 #### Table of Mechanics
 
 A brief description of the primary attacks performed by Vloxx in the encounter. Click on a mechanic to view additional information.
@@ -1184,6 +1199,7 @@ A champion and three Elite versions of these enemies are spawned at the beginnin
 [Champion Sword]: #weapons
 [Champion Weapons]: #weapons
 [Champion Elemental]: #elementals
+[Champion Elementals]: #elementals
 [Elite Elementals]: #elementals
 
 <!-- Other -->
