@@ -517,6 +517,9 @@ Non-fixated players targeted by [Probability Distribution] should not place it a
 
 Whenever [Echoing Blade] occurs, use <img class='inline cpc'> [Corrosive Poison Cloud] and <img class='inline feedback'> [Feedback] on both the <img class='inline fixate-icon'> [Fixate] and the main stack. Solve [Greens] by having the <img class='inline fixate-icon'> [Fixate] stay where he is and sending players (whether it be the healers or the center group, according to your strategy) to their green.
 
+{: .legendary}
+In Legendary Mode, the red swords from [Echoing Blade] cannot be blocked using projectile negation. Be aware that this skill will deal more damage compared to CM runs: players should be ready to dodge, sidestep incoming projectiles, and heal.
+
 The next <img class='inline fixate-icon'> [Fixate] will usually be selected during [Echoing Blade], immediately after the second set of [Greens]. They should be ready to quickly change places with the previous <img class='inline fixate-icon'> [Fixate] in order to prevent [Division Eternal] from hitting the main stack.
 
 Once this skill casts, the new <img class='inline fixate-icon'> [Fixate] should move through the boss's hitbox to the left side and bait the direction for [Slice Through Reality]. Healers should once more provide <img class='inline stability'> [Stability]/<img class='inline stunbreak'> [Stunbreak] and <img class='inline superspeed'> [Superspeed] to facilitate repositioning after the port.

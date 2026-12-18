@@ -7,6 +7,7 @@ nav_order: 100
 ## Resources
 - <img class='inline vl-icon'> [Void Lounge](https://discord.com/invite/voidlounge) - a public discord server with regular progression and kill runs for Nexus of Eternity CM and LCM, among other things. Highly recommended to any player who enjoys endgame instanced content.
 - <img class='inline leykeep-icon'> [Ley Keep](https://leykeep.com/) has many specialized builds and guides for the Nexus of Eternity and other difficult content.
+- Community marker packs for the Nexus of Eternity can be found [here](./strategy/index.html#markers).
 - <img class='inline' src='./images/snowcrows.png'> [SnowCrows](https://snowcrows.com/) is the go-to for endgame builds.
 
 ## Credits
