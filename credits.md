@@ -20,4 +20,4 @@ nav_order: 100
 
 A big thank you to everyone who gave feedback on this guide and helped make it what it currently is:
 
-*Bear, Mike, Spencer, Stina, Wolf*
+*Ars, Bear, Mike, Spencer, Stina, Syncesta, Wolf*
